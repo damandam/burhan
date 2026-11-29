@@ -477,3 +477,15 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 - Core: counting = concept + non-identity (Frege via SEP); Aquinas ST I q.30 a.3 denies number-as-quantity in God but affirms transcendental multitude. Branches: genus vs concept (differentia explained; Shahāda; 21:22, 38:5, 6:19; Ibn Taymiyya on universals; compare visual), "beyond logic" (ST I q.25 a.3), deck-of-cards reply, "God is a mass word" (Exod 20:3, 1 Cor 8:5–6, Athanasian Creed), relations vs differentia, Gregory of Nyssa / special pleading. Steps visual + facts.
 - Verified: Aquinas q.30 a.3 and q.25 a.3 (newadvent), Frege's "statement of number = assertion about a concept" (SEP). The deck example is our illustration, not attributed to Frege.
 - 2026-11-28 addendum: new branch under "active power" on `allah-acts-in-time`: "Grant it: potential → act — still a deficiency?" answered with Ibn Taymiyya (a fortiori argument, critique of timeless speech, wisdom at the right time; SEP §4.2/4.4/4.5), 85:16, 11:107, 55:29; steps visual.
+
+## 2026-11-29 · Christianity audit vs Discord exports (block 1)
+- Audit: every Christianity channel and forum thread in the IA / Deenresponds / Averroes exports already maps to a card (0 raw tiles left).
+  The 7 "thin" cards were checked by hand; most of their source text sits on sibling cards (e.g. Isaiah 42 criteria, Bukhārī 2125).
+- New file `topics/2026-11-29-christianity-gap-fill.js` (enhancements only): Song of Songs 5:16 + "The Fathers read Song 5 prophetically"
+  (Ambrose, Aponius, Cyril of Alex., Cyril of Jer., Cassian, Gregory of Nyssa — Deen posted these in DR #deuteronomy-33-2);
+  Isaiah 42 + "Two servants in one chapter" (42:19) and "Kedar is Ishmael" (Edom vs Kedar, Jabal Salʿ, Ataie); LPT + two resources.
+- OPEN GAP: 13 Deenresponds Christianity categories were collapsed during the export and are missing entirely (Deen's Notes NT
+  Corruptions, Early Church Fathers were not Trinitarians, Church Fathers on Modesty, Ebionites, Refuting Trinity in the OT, Refuting
+  Jesus in the OT, Polygamy in the OT, Bible Contradictions, Logical Problem of the Incarnation, Notes on Injil and Q, Arguments Against
+  Paul, Refuting John Fontain, Intertexts with Gospels, The Christian Dilemma). Needs Chrome (Discord logged in) or the bot in DR.
+  DR #workers-prophecy and #isaiah-24 hold only images (Deen's notes), not readable from the export.
