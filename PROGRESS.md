@@ -500,3 +500,6 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 - Transcripts + notes: ~/Downloads/burhan-media/hijab-phd/ (notes.md). The playlist runs backwards (last video = session 1).
 - Atharī notes are marked as such; Hijab's own views (context-bound reading of dhamm al-kalām; critique of Ibn Taymiyya) are attributed to him.
 - tools/card-test.js crashes on bare folders (folder() nodes without children) — cards themselves pass; verified in the browser instead.
+- 2026-11-30 addendum: 8 hand-drawn SVG diagrams (`shots/pg-*.svg`, generator `tools/proving-god-diagrams.py`): proof flowchart,
+  set of dependents, train without engine, infinity (adding vs removing), two kinds of dependence, objection→answer tree, timeline,
+  oneness. Attached by `topics/2026-11-30-proving-god-visuals.js` (thumbnails on 8 debate cards; a first "Diagram" point on 5 explainers).
