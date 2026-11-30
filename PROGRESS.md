@@ -489,3 +489,14 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
   Jesus in the OT, Polygamy in the OT, Bible Contradictions, Logical Problem of the Incarnation, Notes on Injil and Q, Arguments Against
   Paul, Refuting John Fontain, Intertexts with Gospels, The Christian Dilemma). Needs Chrome (Discord logged in) or the bot in DR.
   DR #workers-prophecy and #isaiah-24 hold only images (Deen's notes), not readable from the export.
+
+## 2026-11-30 · Atheism: "Proving God: the argument from dependency" (Mohammed Hijab, Inside My PhD Thesis, 21 sessions)
+- New folder `atheism/proving-god` (files `topics/2026-11-30-proving-god-1.js`, `-2.js`), sorted in 6 parts for beginners:
+  1 Start here (course map, glossary of 14 terms, Atharī method) · 2 The argument (Ibn Sīnā's Burhān al-Ṣiddīqīn step by step;
+  dependency vs kalām) · 3 Muslim thinkers (timeline 1037→1328; infinity al-Ghazālī/Ibn Sīnā/Ibn Rushd; bodies-and-accidents proof;
+  Ibn Taymiyya on proving God; sessions 6–7 side topic) · 4 Metaphysics (dependency/grounding, Leibniz PSR/BCCF/modal collapse,
+  oneness & Trinity) · 5 Objections (map, Russell, Hume, Kant & ontological args, backfire/special pleading) · 6 Atharī lens
+  (Hijab vs Ibn Taymiyya on acts in time & jism; what to take/leave). Existing "First cause" and "argument from the default" mounted in.
+- Transcripts + notes: ~/Downloads/burhan-media/hijab-phd/ (notes.md). The playlist runs backwards (last video = session 1).
+- Atharī notes are marked as such; Hijab's own views (context-bound reading of dhamm al-kalām; critique of Ibn Taymiyya) are attributed to him.
+- tools/card-test.js crashes on bare folders (folder() nodes without children) — cards themselves pass; verified in the browser instead.
