@@ -324,6 +324,75 @@
   };
 
   // Master Root Tree for Mark 13:32 / Matt 24:36
+  // Branch F: The Modern "Jewish / Galilean Wedding Tradition" Apologetic Myth
+  const branchJewishWedding = {
+    optWho: 'Watch out · if they say',
+    optLabel: '“It’s a 1st-century Jewish wedding idiom—only the father tells the groom when to fetch the bride!”',
+    they: 'When Jesus said “only the Father knows,” his Jewish audience instantly recognized a 1st-century Galilean wedding custom: a betrothed groom builds a room on his father’s house, and if asked when the wedding is, he humbly replies “only my father knows” until the father inspects the room and tells him to fetch his bride. So Jesus wasn’t claiming ignorance—he was speaking as the Bridegroom!',
+    we: 'Four fatal blows dismantle this popular YouTube/sermon cope: (1) Zero primary 1st-century Jewish sources (OT, Josephus, Philo, Dead Sea Scrolls, Mishnah, or Talmud) attest to any custom where a groom wasn’t allowed to know his wedding day—it is a modern late-20th-century evangelical myth; (2) Actual rabbinic marriage law (Mishnah Ketubot 1:1 & 5:2) proves weddings had FIXED days and legal deadlines; (3) Not ONE Church Father in 1,900 years ever heard of this “obvious” idiom—orthodox scribes even deleted “nor the Son” from Matthew 24:36 instead!; and (4) Mark 13:32 has zero wedding imagery and still concedes genuine subordination even on the analogy itself.',
+    more: {
+      h: '6. The “Jewish / Galilean Wedding Custom” Cope — A Modern Myth Refuted by History & Text',
+      facts: [
+        ['1st-Century Sources', 'ZERO mentions in OT, Josephus, Philo, Dead Sea Scrolls, Mishnah, or Talmud'],
+        ['Mishnah Ketubot 1:1', 'Fixed wedding days: virgins married on Wednesdays, widows on Thursdays'],
+        ['Mishnah Ketubot 5:2', 'Fixed legal deadlines: 12 months for a virgin, 30 days for a widow'],
+        ['Church History (1,900 yrs)', 'NOT ONE Church Father ever cited a “wedding idiom” to explain Mark 13:32!'],
+        ['Mark 13:32–37 Context', 'Zero wedding imagery—uses cosmic judgment + householder on a journey']
+      ],
+      visual: {
+        kind: 'compare',
+        left: {
+          title: 'The Popular “Galilean Wedding” Script',
+          items: [
+            'Claims every 1st-century Jewish groom built a room onto his father’s house and was kept in the dark about his own wedding date',
+            'Claims grooms ritually answered “only my father knows” until a surprise midnight command',
+            'Popularized in late-20th-century Rapture sermons and media (e.g., Before the Wrath, 2020) without primary citations'
+          ]
+        },
+        right: {
+          title: 'Verifiable Historical & Textual Reality',
+          items: [
+            'Zero attestation in any ancient Jewish text; NT parable scholars (e.g., Klyne Snodgrass) note 1st-century Galilean wedding mechanics are largely undocumented',
+            'Mishnah Ketubot 1:1 & 5:2 show fixed community wedding days (Wed/Thu) and fixed 12-month / 30-day legal contracts',
+            'Early Christians never knew this idiom—they took Mark 13:32 literally (Irenaeus, Tertullian) or censored Matt 24:36 MSS!'
+          ]
+        }
+      },
+      p: [
+        '1. Demand One Primary Source (They Have None): Ask the apologist on the spot to name ONE ancient Jewish source from the 1st century—the Hebrew Bible, Josephus, Philo, the Dead Sea Scrolls, the Mishnah, or the Talmud—that describes a groom building an addition onto his father’s house, being kept ignorant of his own wedding day, and saying “only my father knows.” None exists. Mainstream historians and New Testament scholars classify this rigid “Galilean wedding” protocol as a modern evangelical myth retrofitted onto Mark 13:32 and John 14:2 to harmonize pre-tribulation Rapture theology and dodge Christ’s lack of omniscience.',
+        '2. Actual Jewish Marriage Law Proves the Exact Opposite (Mishnah Ketubot 1:1 & 5:2): Far from being a secret surprise known only to the groom’s father, ancient Jewish weddings were planned community and legal events with fixed days and statutory deadlines. Mishnah Ketubot 1:1 prescribes: “A virgin is married on the fourth day [Wednesday] and a widow on the fifth day [Thursday], for courts sit in the towns twice a week, on Mondays and Thursdays.” And Mishnah Ketubot 5:2 rules: “A virgin is given twelve months from the time the husband asks for her to prepare herself… and a widow thirty days. If the time arrives and they are not married, she eats of his food.” Both families knew the calendar deadline!',
+        '3. The 1,900-Year Silence of the Church Fathers & Scribal Censorship: If every 1st-century Jew and early Christian “instantly recognized” Mark 13:32 as a harmless wedding saying, why did NOT A SINGLE Church Father—not Irenaeus, Tertullian, Origen, Athanasius, Hilary, Basil, Gregory of Nazianzus, Chrysostom, Ambrose, Augustine, or Aquinas—ever mention it? Instead, Irenaeus and Tertullian accepted Jesus’s ignorance literally, post-Nicene Fathers invented mutually contradictory dodges, and orthodox scribes literally deleted “nor the Son” from Matthew 24:36 manuscripts! Nobody mutilates Holy Scripture to hide an innocent wedding metaphor.',
+        '4. The Immediate Context (Mark 13:32–37) Destroys the Analogy: Mark 13 contains ZERO wedding imagery. Verse 32 sits between the fig tree (vv. 28–31) and the parable of a householder going on a journey and leaving his servants on watch (vv. 33–37), using the exact same cognitive verb oida (“know”) for “no one,” “the angels,” “the Son,” and the disciples (“you do not know,” vv. 33, 35). Even worse for the apologist: in a human father-son wedding analogy, the son genuinely lacks his father’s authority and knowledge—so even if the custom had existed, it would still depict a subordinate Son, not a co-equal, co-omniscient Person of the Trinity!'
+      ],
+      quotes: [
+        {
+          by: 'Mishnah Ketubot 1:1 (Fixed Wedding Days in Ancient Jewish Law)',
+          en: 'A virgin is married on Wednesday and a widow on Thursday; because the courts sit in the towns twice a week, on Monday and on Thursday, so that if he had a claim concerning virginity he would go early to the court.',
+          ref: 'Mishnah Ketubot 1:1'
+        },
+        {
+          by: 'Mishnah Ketubot 5:2 (Fixed Statutory Betrothal Deadlines)',
+          en: 'A virgin is given twelve months from the time the husband asks for her, to prepare herself… and a widow thirty days. If the time arrived and they were not married, she eats of his [food] and eats of terumah.',
+          ref: 'Mishnah Ketubot 5:2'
+        },
+        {
+          by: 'Mark 13:32–35 (Zero Wedding Imagery — Plain Cognitive Non-Knowledge)',
+          en: 'But concerning that day or that hour, no one knows (οὐδεὶς οἶδεν), not even the angels in heaven, nor the Son, but only the Father. Be on guard, keep awake. For you do not know (οὐκ οἴδατε) when the time will come. It is like a man going on a journey, when he leaves home and puts his servants in charge…',
+          ref: 'Mark 13:32–35'
+        }
+      ],
+      src: [
+        'Mishnah Ketubot 1:1 & 5:2 (fixed wedding days & betrothal deadlines)',
+        'Mark 13:32–37; Matthew 24:36; Acts 1:7',
+        'Klyne Snodgrass, Stories with Intent (paucity of 1st-century Galilean wedding evidence)',
+        'Irenaeus, Against Heresies 2.28.6; Basil of Caesarea, Letter 236.2 (zero patristic attestation of any wedding idiom)'
+      ],
+      credit: CR_ALL,
+      link: LINK_DR
+    },
+    next: []
+  };
+
   const MASTER_CARD = {
     title: "Mark 13:32: the Son doesn't know the Hour",
     k: 'Christology · Omniscience · Flagship Playbook',
@@ -362,7 +431,8 @@
                 '“He knew but hid it” (Hilary) → Theodoret: turns “the Truth” into a liar.',
                 '“He knew signs = Hour” (Athanasius) → Obstetrician fallacy.',
                 '“Cognitive vs. deed” (Epiphanius) → Contradicts Greek oida & still subordinates Son.',
-                '“Not in Matt 24:36 MSS” → Proves intentional orthodox scribal deletion!'
+                '“Not in Matt 24:36 MSS” → Proves intentional orthodox scribal deletion!',
+                '“Jewish wedding idiom” → Zero 1st-century sources; contradicted by Mishnah Ketubot 1:1, 5:2 & 1,900 yrs of Church Fathers!'
               ]
             }
           },
@@ -401,7 +471,7 @@
           credit: CR_ALL,
           link: LINK_DR
         },
-        next: [branchHumanNature, branchFathers, branchManuscripts, branchKnowsAll, branchQ4361]
+        next: [branchHumanNature, branchJewishWedding, branchFathers, branchManuscripts, branchKnowsAll, branchQ4361]
       },
       sum: '“Not even the angels, nor the Son, but only the Father” (Mark 13:32; Matt 24:36) establishes an ascending hierarchy of knowledge that excludes the Son from omniscience—taken literally by Irenaeus and Tertullian, censored by later Matthew copyists (misleading Basil), and unfixable by the condemned Agnoetae “human nature” dodge or Hilary’s “economy of silence.”'
     }
