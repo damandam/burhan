@@ -289,7 +289,49 @@ main{position:relative;z-index:2}
 .dr-cmp ul{list-style:none;display:grid;gap:8px}
 .dr-cmp li{font-size:14.5px;line-height:1.55;color:rgba(236,226,200,.85);padding-left:12px;border-left:2px solid var(--line)}
 .src a{font-size:11px;border:1px solid var(--line);padding:4px 9px;border-radius:99px;display:inline-block}
-@media (max-width:760px){.dr-cmp{grid-template-columns:1fr}.pcard{grid-template-columns:26px 1fr;gap:10px;padding:14px}}
+/* bespoke non-uniform teaching visuals (intuition, syllogism, matrix, taxonomy, chess, stage) */
+.vis-intuition{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}
+.vis-intuition .ib{border:1px solid var(--line);border-radius:6px;padding:16px 18px;background:rgba(255,255,255,.025)}
+.vis-intuition .ib.i1{border-top:3px solid #d4a84b}.vis-intuition .ib.i2{border-top:3px solid #7c86e0}.vis-intuition .ib.i3{border-top:3px solid #3fb58a;background:rgba(63,181,138,.06)}
+.vis-intuition small{display:block;font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:6px;opacity:.85}
+.vis-intuition .i1 small{color:#d4a84b}.vis-intuition .i2 small{color:#9ca4f0}.vis-intuition .i3 small{color:#5bd1a6}
+.vis-intuition h4{font-family:var(--serif);font-size:21px;font-weight:600;color:var(--paper);margin:0 0 8px;line-height:1.2}
+.vis-intuition p{margin:0!important;font-size:14.5px;line-height:1.6;color:rgba(236,226,200,.85)}
+.vis-syl{display:grid;gap:10px;margin:20px 0}
+.vis-syl .pr{display:grid;grid-template-columns:46px 1fr minmax(170px,240px);gap:14px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:6px;background:rgba(255,255,255,.025)}
+.vis-syl .pr.con{border-color:color-mix(in srgb,var(--accent) 55%,transparent);background:var(--accent-soft)}
+.vis-syl .tag{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--accent);text-align:center}
+.vis-syl .ptxt b{display:block;font-family:var(--serif);font-size:19px;font-weight:600;color:var(--paper);margin-bottom:3px;line-height:1.25}
+.vis-syl .ptxt span{font-size:14px;line-height:1.5;color:rgba(236,226,200,.8)}
+.vis-syl .deny{font-size:12.5px;line-height:1.45;padding:8px 10px;border-radius:4px;background:rgba(217,122,98,.09);border-left:2px solid #d97a62;color:#ebb1a1}
+.vis-syl .deny strong{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#d97a62;margin-bottom:2px}
+.vis-matrix-wrap{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:6px;background:rgba(255,255,255,.02)}
+.vis-matrix{width:100%;border-collapse:collapse;font-size:14px}
+.vis-matrix th{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.03)}
+.vis-matrix td{padding:11px 14px;border-bottom:1px solid rgba(236,226,200,.08);color:rgba(236,226,200,.86);line-height:1.45;vertical-align:top}
+.vis-matrix td:first-child{font-family:var(--serif);font-weight:600;font-size:17px;color:var(--paper);white-space:nowrap}
+.vis-matrix tr:last-child td{border-bottom:0}
+.vis-tax{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:20px 0}
+.vis-tax .tc{border:1px solid var(--line);border-radius:6px;padding:16px;background:rgba(255,255,255,.025);border-left:3px solid var(--accent)}
+.vis-tax .tc.t-warn{border-left-color:#d97a62}.vis-tax .tc.t-ok{border-left-color:#3fb58a}.vis-tax .tc.t-gold{border-left-color:#d4a84b}
+.vis-tax .ttag{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:5px;display:block}
+.vis-tax .tc.t-warn .ttag{color:#d97a62}.vis-tax .tc.t-ok .ttag{color:#5bd1a6}.vis-tax .tc.t-gold .ttag{color:#d4a84b}
+.vis-tax h4{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--paper);margin:0 0 6px;line-height:1.2}
+.vis-tax p{margin:0 0 8px!important;font-size:14px;line-height:1.55;color:rgba(236,226,200,.84)}
+.vis-tax .tex{font-size:13px;padding:7px 9px;border-radius:4px;background:rgba(255,255,255,.04);color:rgba(236,226,200,.78);line-height:1.45}
+.vis-chess{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:10px;margin:20px 0}
+.vis-chess .mv{border:1px solid var(--line);border-radius:6px;padding:14px 15px;background:rgba(255,255,255,.02);position:relative}
+.vis-chess .mv.m-them{border-top:2px solid #d97a62}.vis-chess .mv.m-trap{border-top:2px solid #d4a84b}.vis-chess .mv.m-us{border-top:2px solid #7c86e0}.vis-chess .mv.m-mate{border-top:2px solid #3fb58a;background:rgba(63,181,138,.06)}
+.vis-chess small{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:5px}
+.vis-chess .m-them small{color:#d97a62}.vis-chess .m-trap small{color:#d4a84b}.vis-chess .m-us small{color:#9ca4f0}.vis-chess .m-mate small{color:#5bd1a6}
+.vis-chess b{display:block;font-family:var(--serif);font-size:18px;color:var(--paper);margin-bottom:5px;line-height:1.2}
+.vis-chess p{margin:0!important;font-size:13.5px;line-height:1.5;color:rgba(236,226,200,.82)}
+.vis-stage{margin:20px 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#f7f2e7;color:#1a1712}
+.vis-stage .st-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:#16151a;color:#ece2c8;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.vis-stage .st-img{display:block;width:100%;border:0;background:transparent;padding:14px;cursor:zoom-in}
+.vis-stage .st-img img{display:block;width:100%;max-height:460px;object-fit:contain;margin:0 auto}
+.vis-stage figcaption{padding:10px 16px 14px;font-size:13.5px;line-height:1.5;color:#3d362b;border-top:1px solid rgba(26,23,18,.12)}
+@media (max-width:760px){.dr-cmp,.vis-intuition{grid-template-columns:1fr}.vis-syl .pr{grid-template-columns:36px 1fr}.vis-syl .deny{grid-column:1 / -1}.pcard{grid-template-columns:26px 1fr;gap:10px;padding:14px}}
 .doc{margin:24px 0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#ece2c8;color:#1a1712}
 .doc figcaption{font-size:10px;letter-spacing:.22em;text-transform:uppercase;padding:10px 16px;background:#1a1712;color:#ece2c8}
 .doc-ar{font-family:'Amiri',serif;direction:rtl;font-size:26px;line-height:1.8;padding:18px 20px 6px}
@@ -387,7 +429,7 @@ main{position:relative;z-index:2}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script>window.TOPICS=[];window.topic=(path,node)=>TOPICS.push({path,node});</script>
 <script>/* load topic files fresh every time */
-['sections','burhan-lib','trinity-logic','christology-qua','received-authority','quran-preservation','bible-preservation','atheism','remaining','library','curated-lib','curated-creed','curated-quran','curated-hadith','curated-proofs','curated-law','curated-general','curated-christianity','curated-misc','curated-dr-hadith','curated-dr-quran','curated-dr-christianity','curated-av','curated-media','curated-dr-rest','curated-av1','curated-av2','curated-av3','curated-enrich','curated-remap','curated-organise','aisha','zaynab','safiyya','polygyny','forced-marriage','marriage-rest','war','qurayza','war-rest','slavery','women','apostasy','prophet','sects','proofs','creed-governance','creed-attributes','creed-rest','quran-block1','quran-block2','quran-block3','quran-block4','hadith-block1','hadith-block2','hadith-block3','hadith-block4','hadith-block5','hadith-block6','hadith-block7','hadith-block8','hadith-block9','quran-av1','quran-av2','quran-av3','quran-av4','quran-av5','quran-av6','quran-av7','quran-av8','quran-av9','christ-av1','islam-av1','islam-av2','islam-av3','enrich-islam1','enrich-other1','enrich-church1','enrich-christ-practice','enrich-christ-jesus-de','enrich-christ-jesus-dr','enrich-islam-proofs','enrich-christ-rest','islam-av4','islam-av5','christ-av2-child1','christ-av3-child2','christ-av5-contradictions','christ-av8-bible-science','christ-av4-prophet-bible','christ-av6-paul','christ-av7-corrects-slavery','christ-av10-endtimes-adulteress','christ-av11-misc','scans-batch1','pdf-enrichment1','scans-batch2','pdf-enrichment2','prophet-tribal-call','av1-media-islam','gospel-authorship-playbook','no-trinity-before-nicaea','visual-audit-1-misc','visual-audit-2-morality','visual-audit-3-creed','visual-audit-4-prophet-sects','visual-audit-5a-hadith','visual-audit-5b-hadith','visual-audit-6a-quran','visual-audit-6b-quran','av1-media-christ','ia-subthreads','dr-uncovered-islam','dr-uncovered-christ','dr-batch5-islam','dr-batch5-christ','block6-ia-av-scans','playbook-depth-upgrade','dr-batch8-quran','dr-batch8-dilemma','av2-wave1-islam','av2-wave1-christ','av2-wave2-christ','av2-wave3-mss','av2-wave3-patristic','av2-wave2a-islam','av2-wave2b-islam','trinity-modal','ot-trinity-angel-playbook','islamic-dilemma-playbook','jesus-slept-playbook','two-natures-playbook','gospel-divinity','shamoun-ot-trinity','otj-lib','otj-isaiah53','otj-messiah','otj-psalms','otj-covenant','otj-method','otj-isaiah53-oma','otj-mounts','2026-11-25-hahn-unter-dem-thron','2026-11-25-a3-block1','2026-11-25-a3-block2','2026-11-25-a3-block3','2026-11-25-a3-block4','2026-11-25-a3-block5','2026-11-25-a3-block6','2026-11-25-a3-block7','2026-11-25-a3-block8','2026-11-25-a3-block9','2026-11-25-a3-block10','2026-11-25-a3-block11','2026-11-25-a3-block12','2026-11-25-a3-block13','2026-11-25-a3-block14','2026-11-25-a3-block15','2026-11-25-a3-block16','2026-11-25-a3-nachtrag1','2026-11-25-a3-block17','2026-11-25-a3-block18','2026-11-25-a3-block19','2026-11-26-hadith-widersprueche','2026-11-26-salomo-ameise','2026-11-26-jawniyya-beruehrung','2026-11-26-neun-zeichen','2026-11-26-kreuzigung-argumente','2026-11-26-a3-block20','2026-11-26-a3-block21','2026-11-26-a4-block1','2026-11-26-a4-block2','2026-11-27-trinity-indexical','2026-11-27-trinity-experiential','2026-11-27-trinity-who-says-i','mark-13-32-hour-playbook','2026-11-28-quran-5-73-third-of-three','2026-11-28-allah-acts-in-time','2026-11-28-trinity-counting-god','sent-with-the-sword-playbook','2026-11-29-christianity-gap-fill','2026-11-30-proving-god-1','2026-11-30-proving-god-2','2026-11-30-proving-god-visuals'].forEach(f=>document.write('<script src="topics/'+f+'.js?v='+Date.now()+'"><\/script>'));</script>
+['sections','burhan-lib','trinity-logic','christology-qua','received-authority','quran-preservation','bible-preservation','atheism','remaining','library','curated-lib','curated-creed','curated-quran','curated-hadith','curated-proofs','curated-law','curated-general','curated-christianity','curated-misc','curated-dr-hadith','curated-dr-quran','curated-dr-christianity','curated-av','curated-media','curated-dr-rest','curated-av1','curated-av2','curated-av3','curated-enrich','curated-remap','curated-organise','aisha','zaynab','safiyya','polygyny','forced-marriage','marriage-rest','war','qurayza','war-rest','slavery','women','apostasy','prophet','sects','proofs','creed-governance','creed-attributes','creed-rest','quran-block1','quran-block2','quran-block3','quran-block4','hadith-block1','hadith-block2','hadith-block3','hadith-block4','hadith-block5','hadith-block6','hadith-block7','hadith-block8','hadith-block9','quran-av1','quran-av2','quran-av3','quran-av4','quran-av5','quran-av6','quran-av7','quran-av8','quran-av9','christ-av1','islam-av1','islam-av2','islam-av3','enrich-islam1','enrich-other1','enrich-church1','enrich-christ-practice','enrich-christ-jesus-de','enrich-christ-jesus-dr','enrich-islam-proofs','enrich-christ-rest','islam-av4','islam-av5','christ-av2-child1','christ-av3-child2','christ-av5-contradictions','christ-av8-bible-science','christ-av4-prophet-bible','christ-av6-paul','christ-av7-corrects-slavery','christ-av10-endtimes-adulteress','christ-av11-misc','scans-batch1','pdf-enrichment1','scans-batch2','pdf-enrichment2','prophet-tribal-call','av1-media-islam','gospel-authorship-playbook','no-trinity-before-nicaea','visual-audit-1-misc','visual-audit-2-morality','visual-audit-3-creed','visual-audit-4-prophet-sects','visual-audit-5a-hadith','visual-audit-5b-hadith','visual-audit-6a-quran','visual-audit-6b-quran','av1-media-christ','ia-subthreads','dr-uncovered-islam','dr-uncovered-christ','dr-batch5-islam','dr-batch5-christ','block6-ia-av-scans','playbook-depth-upgrade','dr-batch8-quran','dr-batch8-dilemma','av2-wave1-islam','av2-wave1-christ','av2-wave2-christ','av2-wave3-mss','av2-wave3-patristic','av2-wave2a-islam','av2-wave2b-islam','trinity-modal','ot-trinity-angel-playbook','islamic-dilemma-playbook','jesus-slept-playbook','two-natures-playbook','gospel-divinity','shamoun-ot-trinity','otj-lib','otj-isaiah53','otj-messiah','otj-psalms','otj-covenant','otj-method','otj-isaiah53-oma','otj-mounts','2026-11-25-hahn-unter-dem-thron','2026-11-25-a3-block1','2026-11-25-a3-block2','2026-11-25-a3-block3','2026-11-25-a3-block4','2026-11-25-a3-block5','2026-11-25-a3-block6','2026-11-25-a3-block7','2026-11-25-a3-block8','2026-11-25-a3-block9','2026-11-25-a3-block10','2026-11-25-a3-block11','2026-11-25-a3-block12','2026-11-25-a3-block13','2026-11-25-a3-block14','2026-11-25-a3-block15','2026-11-25-a3-block16','2026-11-25-a3-nachtrag1','2026-11-25-a3-block17','2026-11-25-a3-block18','2026-11-25-a3-block19','2026-11-26-hadith-widersprueche','2026-11-26-salomo-ameise','2026-11-26-jawniyya-beruehrung','2026-11-26-neun-zeichen','2026-11-26-kreuzigung-argumente','2026-11-26-a3-block20','2026-11-26-a3-block21','2026-11-26-a4-block1','2026-11-26-a4-block2','2026-11-27-trinity-indexical','2026-11-27-trinity-experiential','2026-11-27-trinity-who-says-i','mark-13-32-hour-playbook','2026-11-28-quran-5-73-third-of-three','2026-11-28-allah-acts-in-time','2026-11-28-trinity-counting-god','sent-with-the-sword-playbook','2026-11-29-christianity-gap-fill','2026-11-30-proving-god-1','2026-11-30-proving-god-2','2026-11-30-proving-god-visuals','hijab-phd-masterclass-1','hijab-phd-masterclass-2','hijab-phd-masterclass-3a','hijab-phd-masterclass-3b'].forEach(f=>document.write('<script src="topics/'+f+'.js?v='+Date.now()+'"><\/script>'));</script>
 <script>
 /* ============ DATA (demo) ============ */
 const DATA = {
@@ -789,17 +831,42 @@ function parseProofPoint(t){
   if(m && !/^https?$/i.test(m[1]) && !m[1].includes('://')) return {h:m[1].trim(), body:m[2].trim()};
   return {h:'', body:String(t)};
 }
+function renderRichVisual(v){
+  if(!v||!v.kind) return '';
+  if(v.kind==='compare'){
+    const L=v.left||{title:'',items:[]}, R=v.right||{title:'',items:[]};
+    return `<div class="dr-cmp"><div class="cbox l"><h4>${esc(L.title)}</h4><ul>${(L.items||[]).map(x=>`<li>${linkify(typeof x==='string'?x:(Array.isArray(x)?x[0]+(x[1]?': '+x[1]:''):(x.h?x.h+(x.sub?': '+x.sub:''):'')))}</li>`).join('')}</ul></div><div class="cbox r"><h4>${esc(R.title)}</h4><ul>${(R.items||[]).map(x=>`<li>${linkify(typeof x==='string'?x:(Array.isArray(x)?x[0]+(x[1]?': '+x[1]:''):(x.h?x.h+(x.sub?': '+x.sub:''):'')))}</li>`).join('')}</ul></div></div>`;
+  }
+  if(v.kind==='steps'){
+    return `<ol class="dr-steps">${(v.items||[]).map((it,i)=>{const h=Array.isArray(it)?it[0]:it.h, sub=Array.isArray(it)?it[1]:(it.sub||''); return `<li><span class="sn">${String(i+1).padStart(2,'0')}</span><div><b>${esc(h)}</b>${sub?`<span>${linkify(sub)}</span>`:''}</div></li>`;}).join('')}</ol>`;
+  }
+  if(v.kind==='intuition'){
+    const cols=[['i1',v.picture||{}],['i2',v.logic||{}],['i3',v.aha||{}]];
+    return `<div class="vis-intuition">${cols.map(([cls,b])=>`<div class="ib ${cls}"><small>${esc(b.k||'')}</small><h4>${esc(b.h||'')}</h4><p>${linkify(b.p||'')}</p></div>`).join('')}</div>`;
+  }
+  if(v.kind==='syllogism'){
+    return `<div class="vis-syl">${(v.premises||[]).map((pr,i)=>`<div class="pr${pr.con?' con':''}"><div class="tag">${esc(pr.tag||(pr.con?'∴':'P'+(i+1)))}</div><div class="ptxt"><b>${esc(pr.h||'')}</b>${pr.sub?`<span>${linkify(pr.sub)}</span>`:''}</div>${pr.deny?`<div class="deny"><strong>${esc(pr.denyLabel||'If denied')}</strong>${linkify(pr.deny)}</div>`:''}</div>`).join('')}</div>`;
+  }
+  if(v.kind==='matrix'){
+    return `<div class="vis-matrix-wrap"><table class="vis-matrix"><thead><tr>${(v.cols||[]).map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${(v.rows||[]).map(r=>`<tr>${r.map(cell=>`<td>${linkify(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  }
+  if(v.kind==='taxonomy'){
+    return `<div class="vis-tax">${(v.items||[]).map(it=>`<div class="tc ${esc(it.tone||'')}">${it.tag?`<span class="ttag">${esc(it.tag)}</span>`:''}<h4>${esc(it.h||'')}</h4><p>${linkify(it.p||'')}</p>${it.ex?`<div class="tex">${linkify(it.ex)}</div>`:''}</div>`).join('')}</div>`;
+  }
+  if(v.kind==='chess'){
+    return `<div class="vis-chess">${(v.moves||[]).map(mv=>`<div class="mv ${esc(mv.tone||'m-us')}"><small>${esc(mv.k||'')}</small><b>${esc(mv.h||'')}</b><p>${linkify(mv.p||'')}</p></div>`).join('')}</div>`;
+  }
+  if(v.kind==='stage'){
+    return `<figure class="vis-stage"><div class="st-bar"><span>${esc(v.title||'Visual diagram')}</span><span>Tap to zoom ⤢</span></div><button class="st-img shot-btn" data-src="${esc(v.src||'')}" data-cap="${esc(v.cap||'')}" aria-label="Enlarge diagram"><img src="${esc(v.src||'')}" alt="${esc(v.cap||'')}" loading="lazy"></button>${v.cap?`<figcaption>${linkify(v.cap)}</figcaption>`:''}</figure>`;
+  }
+  return '';
+}
 function proofBodyHTML(m){
   if(!m) return '';
   const ps=[].concat(m.p||[]).filter(Boolean), sh=m.shots||[], srcs=(m.src||[]).filter(Boolean), facts=m.facts||[], quotes=m.quotes||[];
   const factsH = facts.length ? `<div class="facts-grid">${facts.map(f=>{const k=Array.isArray(f)?f[0]:f.k, v=Array.isArray(f)?f[1]:f.v; return `<div class="fact"><small>${esc(k)}</small><b>${esc(v)}</b></div>`;}).join('')}</div>` : '';
-  let visH='';
-  if(m.visual && m.visual.kind==='compare'){
-    const L=m.visual.left||{title:'',items:[]}, R=m.visual.right||{title:'',items:[]};
-    visH=`<div class="dr-cmp"><div class="cbox l"><h4>${esc(L.title)}</h4><ul>${(L.items||[]).map(x=>`<li>${linkify(typeof x==='string'?x:(x.h?x.h+': '+(x.sub||''):''))}</li>`).join('')}</ul></div><div class="cbox r"><h4>${esc(R.title)}</h4><ul>${(R.items||[]).map(x=>`<li>${linkify(typeof x==='string'?x:(x.h?x.h+': '+(x.sub||''):''))}</li>`).join('')}</ul></div></div>`;
-  } else if(m.visual && m.visual.kind==='steps'){
-    visH=`<ol class="dr-steps">${(m.visual.items||[]).map((it,i)=>{const h=Array.isArray(it)?it[0]:it.h, sub=Array.isArray(it)?it[1]:(it.sub||''); return `<li><span class="sn">${String(i+1).padStart(2,'0')}</span><div><b>${esc(h)}</b>${sub?`<span>${linkify(sub)}</span>`:''}</div></li>`;}).join('')}</ol>`;
-  }
+  const visList = [].concat(m.visuals||[], m.visual?[m.visual]:[]);
+  const visH = visList.map(renderRichVisual).join('');
   const ptsH = ps.length ? `<div class="pcard-list">${ps.map((t,i)=>{
     const {h,body}=parseProofPoint(t);
     const isTurn=/turn the tables|bible|church father|counter|tu quoque/i.test(h);
@@ -854,6 +921,8 @@ function explainerHTML(n){
     <div class="stylobate"></div><p class="vis-hint">Tap a pillar for its evidence</p></div>`;
   else if(V.kind==='steps') vis=`<ol class="steps">${V.items.map((it,i)=>`<li><button class="stp more" data-n="${reg(it)}"><span class="sn">${i+1}</span><b>${esc(it.h)}</b>${it.sub?`<small>${esc(it.sub)}</small>`:''}</button></li>`).join('')}</ol>`;
   else if(V.kind==='compare') vis=`<div class="cmp">${[V.left,V.right].map((col,ci)=>`<div class="col ${ci?'r':'l'}"><h4>${esc(col.title)}</h4>${col.items.map(it=>`<button class="ci more" data-n="${reg(it)}"><b>${esc(it.h)}</b>${it.sub?`<small>${esc(it.sub)}</small>`:''}</button>`).join('')}</div>`).join('<div class="vs">vs</div>')}</div>`;
+  else if(V.kind) vis=renderRichVisual(V);
+  if(a.visuals && a.visuals.length) vis += a.visuals.map(renderRichVisual).join('');
   const cards=(a.cards||[]).length?`<h3 class="ex-k">Key points</h3><div class="kcards">${a.cards.map((c,i)=>`<button class="kc more" data-n="${reg(c)}"><span class="kn">${String(i+1).padStart(2,'0')}</span><b>${esc(c.h)}</b><span>${esc(c.short||[].concat(c.p||[])[0]||'')}</span><em>Details ＋</em></button>`).join('')}</div>`:'';
   const ev=(a.evidence||[]).length?`<h3 class="ex-k">Evidence</h3>${a.evidence.map(q=>`<div class="quote">${q.ar?`<span class="ar">${esc(q.ar)}</span>`:''}${esc(q.en)}${q.ref?` <small class="qref">— ${esc(q.ref)}</small>`:''}</div>`).join('')}`:'';
   return `<div class="art ex"><div class="eyebrow">${esc(n.k||'')} · Explainer</div><h2 class="h1" style="font-size:clamp(46px,8vw,110px)">${esc(n.title)}</h2>
