@@ -503,3 +503,15 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 - 2026-11-30 addendum: 8 hand-drawn SVG diagrams (`shots/pg-*.svg`, generator `tools/proving-god-diagrams.py`): proof flowchart,
   set of dependents, train without engine, infinity (adding vs removing), two kinds of dependence, objection→answer tree, timeline,
   oneness. Attached by `topics/2026-11-30-proving-god-visuals.js` (thumbnails on 8 debate cards; a first "Diagram" point on 5 explainers).
+
+## 2026-12-03 — Rome prophecy (Qurʾān 30:2–5) rebuilt as a full debate card
+- `topics/2026-12-03-rum-prophecy.js` overrides `islam/proofs/d-ia-prophecies-1/t-roman-prophecy` ("The Romans will win again"):
+  the short explainer becomes a debate map with a root plus 7 objections and 2 sub-forks. The objections: Badr dating (Tirmidhī 3192 ḥasan gharīb; Makkan by consensus;
+  al-Mubārakfūrī "nazalat = quriʾat"), ʿAṭiyya al-ʿAwfī (Kalbī/"Abu Saʿīd" tadlīs; scan wall; why al-Albānī's shāhid fails), Badr vs
+  Ḥudaybiyya reports, the ghalabat reading (al-Jufrī chain; al-Ṭabarī's ijmāʿ verdict; Abū al-Dardāʾ), biḍʿ 3–9 (615→622; Tirmidhī 3191),
+  adnā al-arḍ, "too vague", Tesei's vaticinium ex eventu (Ghaffar/Cole/Sinai; Tübingen MA VI 165), and the Averroes "Romans the majority
+  at the Hour" branch. The Averroes additions from islam-av5.js and quran-av8.js are folded in, because the override replaces that article.
+- Sources: @reasoned_islam X thread (20 Apr 2026), OpenIslam article (28 Apr 2026), IA #prophecies › Roman prophecy, DR search "ghulibat".
+- 21 screenshots `shots/rum-*.webp`. The X ones are cropped to the tweet column (no account sidebar).
+- Left out as weak: OpenIslam's "622 battle at the Dead Sea" (the 622 campaign was in Asia Minor/Armenia), the Saladin/abjad reading,
+  "Christians faked the dates", and the Isrāʾ dating anchor. The "lowest land" reading is kept only as an honest side note.
