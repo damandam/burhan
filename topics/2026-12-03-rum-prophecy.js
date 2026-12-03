@@ -3,7 +3,7 @@
    Sources: @reasoned_islam X thread (20 Apr 2026); OpenIslam, "Surah al-Rum Prophecy Refuted? Answering the Badr Hadith and 'Ghalabat'
    Reading Doubt" (28 Apr 2026); Islamic Apologetics #prophecies › "Roman prophecy"; Deenresponds search "ghulibat"; and the two Averroes
    additions that already sat on this card (islam-av5.js, quran-av8.js), folded in so nothing is lost. Gathered 2026-12-03.
-   Left out on purpose (weak, see research/rum-prophecy/README.md §7): "622 battle at the Dead Sea", the Saladin/abjad reading,
+   Left out on purpose (weak, see research/rum-prophecy/README.md §7): "622 battle at the Dead Sea" (the "lowest land" point is kept, with limits, in branch 4a), the Saladin/abjad reading,
    "Christians faked the dates", the Isrāʾ dating anchor. */
 (()=>{
 const {cr,N,card}=window.B;
@@ -146,7 +146,26 @@ card('islam/proofs/d-ia-prophecies-1/t-roman-prophecy',{
           "Badr check · Jerusalem fell in May 614 and Badr was in March 624: 9 years 8 months. Even the latest reckoning of the believers' rejoicing stays under ten."
         ],
         ["Tirmidhī 3191","al-Ṭabarī 20/71 (Qatāda)","Ibn Kathīr on 30:2–5","Encyclopaedia Britannica, “Heraclius”"],
-        [],
+        [
+          N(cr(OI,RI),
+            "But the Qurʾān never says “three to nine years”. It only says biḍʿ sinīn, “a few years”. The 3–9 was added by commentators later, so you can stretch the window to whatever fits.",
+            "The 3–9 was not added later. The Prophet ﷺ defined it himself, in Makkah, while the bet with the Quraysh was still running and before anyone knew the result: “Biḍʿ is between three and nine.” al-Māwardī calls it a naṣṣ, an explicit text, from the Messenger ﷺ. The definition makes the prophecy easier to falsify, not harder: anything outside 3–9 (or at most 10) would have been a failure. And Rome's turn in 622 came about seven years after the revelation, inside either count.",
+            "“It doesn't say 3 to 9 years”",
+            [
+              "Steelman · biḍʿ by itself is an indefinite word (“some, a few”), and on its own it gives no exact number.",
+              "Answer · the Prophet ﷺ fixed it in the wager reports: «هلّا احتطتَ، فإنّ البِضع ما بين الثلاث إلى التسع» (“Why didn't you take precautions? Biḍʿ is between three and nine”, al-Ṭabarī on 30:3, from Ibn ʿAbbās; Tirmidhī 3191).",
+              "Answer · Ibn ʿĀshūr's version: Abu Bakr had named six years, the six passed before Rome prevailed, and the Prophet ﷺ said «ألا أخفضتَ… ألا جعلته إلى دون العشر، فإن البضع ما بين الثلاث إلى التسع» (“Why didn't you make it under ten? Biḍʿ is between three and nine”). The window was public before the outcome.",
+              "Answer · al-Māwardī (al-Nukat wa-l-ʿUyūn) on «في بضع سنين»: “it is between three and ten, and this is a text (naṣṣ) from the Messenger ﷺ.” Some linguists said 1–10 or 2–9. No one makes it longer than ten.",
+              "Answer · so the critic's “you can stretch it” fails. A word fixed by the Prophet ﷺ to under ten, at the time of the bet, is a tighter deadline than most prophecies give.",
+              "Turn the tables · the critics who say the prophecy “failed” use this same 3–9 window to make their case (branch above). They cannot say the window exists when they need a deadline and doesn't exist when the deadline is met."
+            ],
+            ["al-Ṭabarī on 30:3 (Ibn ʿAbbās)","Tirmidhī 3191","Ibn ʿĀshūr, al-Taḥrīr wa-l-Tanwīr on 30:3","al-Māwardī, al-Nukat wa-l-ʿUyūn on 30:3"],
+            [],
+            {shots:[
+              {src:S('tabari-bid-three-to-nine'),cap:'al-Ṭabarī on 30:3 (tafsir.app): marked, the Prophet ﷺ to Abu Bakr, “biḍʿ is between three and nine”'},
+              {src:S('ibn-ashur-bid-prophet'),cap:'Ibn ʿĀshūr, al-Taḥrīr wa-l-Tanwīr on 30:3 (tafsir.app): marked, “Why didn’t you make it under ten? Biḍʿ is between three and nine”'},
+              {src:S('mawardi-four-opinions-suddi'),cap:'al-Māwardī, al-Nukat wa-l-ʿUyūn on 30:3 (tafsir.app): marked, biḍʿ “is between three and ten, and this is a text from the Messenger ﷺ”'}]})
+        ],
         {visual:{kind:'steps',items:[
           ["613–614","Persia takes Damascus and Jerusalem"],
           ["c. 615","30:2–5 revealed in Makkah; Abu Bakr's wager"],
@@ -160,15 +179,44 @@ card('islam/proofs/d-ia-prophecies-1/t-roman-prophecy',{
       /* 4. adna */
       N(cr(OI),
         "“Fī adnā al-arḍ” is vague. Apologists even say it means “the lowest land” and point to the Dead Sea, which no classical commentator said.",
-        "We don't need the “lowest point” reading. The classical meaning is “the nearest land”: the part of Rome's territory nearest the Arabs, or nearest Persia. Ibn ʿAbbās says Jordan and Palestine, Mujāhid says al-Jazīra, and many reports name the area between Adhriʿāt and Buṣrā. Jerusalem and Syria fell in exactly that region in 613–614. A concrete place that fits the history is the opposite of vague.",
+        "We don't need the “lowest point” reading. The classical meaning is “the nearest land”: the part of Rome's territory nearest the Arabs, or nearest Persia. Ibn ʿAbbās says the edge of al-Shām, al-Suddī and Muqātil say Jordan and Palestine, Mujāhid says al-Jazīra, and many reports name the area between Adhriʿāt and Buṣrā. Jerusalem and Syria fell in exactly that region in 613–614. A concrete place that fits the history is the opposite of vague.",
         "Adnā al-arḍ: the nearest land",
         [
-          "Ibn ʿAbbās and al-Suddī: Jordan and Palestine. Mujāhid: al-Jazīra (Upper Mesopotamia), Rome's land nearest Persia. ʿIkrima and others: between Adhriʿāt and Buṣrā (al-Ṭabarī; al-Ālūsī, Rūḥ al-Maʿānī).",
+          "al-Ṭabarī: «ومعنى قوله أدنى: أقرب» (“adnā means nearest”), from dunuww, nearness. Ubayy ibn Kaʿb read «في أداني الأرض», “in the nearest parts of the land” (Zād al-Masīr).",
+          "Ibn ʿAbbās: the edge of al-Shām (al-Ṭabarī). al-Suddī: Jordan and Palestine (al-Māwardī; Zād al-Masīr; al-Baḥr al-Muḥīṭ). Muqātil: Jordan and Palestine (al-Qurṭubī). Mujāhid: al-Jazīra (Upper Mesopotamia), Rome's land nearest Persia. ʿIkrima and others: between Adhriʿāt and Buṣrā (al-Ṭabarī; al-Ālūsī, Rūḥ al-Maʿānī).",
           "Ibn Khaldūn: “the nearest land in the verse is Adhriʿāt and Buṣrā, where these wars took place.” Yāqūt (Muʿjam al-Buldān 1/130): Adhriʿāt is on the edge of al-Shām, bordering al-Balqāʾ.",
           "Reasoned Islam: “a land close by”, referring to the destruction of nearby places like Syria and Jerusalem.",
-          "Honest note · adnā can also mean “lower” (Lisān al-ʿArab), and some modern writers link it to the Jordan valley and Dead Sea. That reading is a modern add-on, not the classical tafsīr, so don't build the case on it."
+          "Honest note · adnā can also mean “lower”, and al-Suddī and Muqātil place the defeat in Jordan and Palestine, the region of the Dead Sea. What that does and doesn't prove is in the next branch: keep “nearest land” as the main case."
         ],
-        ["al-Ṭabarī on 30:3","al-Ālūsī, Rūḥ al-Maʿānī on 30:3","Ibn Khaldūn, Tārīkh","Yāqūt, Muʿjam al-Buldān 1/130"]),
+        ["al-Ṭabarī on 30:3","al-Māwardī, al-Nukat wa-l-ʿUyūn on 30:3","al-Qurṭubī on 30:3","Ibn al-Jawzī, Zād al-Masīr on 30:3","al-Ālūsī, Rūḥ al-Maʿānī on 30:3","Ibn Khaldūn, Tārīkh","Yāqūt, Muʿjam al-Buldān 1/130"],
+        [
+          N(cr(OI),
+            "Muslims now claim adnā al-arḍ means “the lowest land on Earth”, the Dead Sea, and that the defeat happened there. That is a modern invention: every classical scholar says adnā means “nearest”.",
+            "Half right. As the meaning of the word, the classical reading is “nearest”, and the case for the prophecy does not rest on “lowest”. But as a fact about the place, it holds: al-Suddī and Muqātil, two early exegetes, put the defeat in “Jordan and Palestine”, the Jordan Rift, whose Dead Sea shore is the lowest land on Earth (about 440 m below sea level). In the 614 campaign the Byzantine troops meant to relieve Jerusalem were garrisoned at Jericho, the lowest city in the world, and fled before the Persian army. So one classical opinion places the defeat in the lowest land on Earth, and adnā can carry that sense too. Present it as a fitting second layer, not as the proof.",
+            "“The lowest land”: what you can and can't claim",
+            [
+              "Steelman · al-Ṭabarī and al-Qurṭubī both gloss adnā as aqrab (“nearest”). No classical commentator says “lowest in elevation”. Ubayy's reading adānī al-arḍ also means “nearest parts”.",
+              "Answer · the word: adnā is the elative of d-n-w and can also mean “lower, lesser”, as in 2:61, «أتستبدلون الذي هو أدنى بالذي هو خير» (“Would you exchange what is lower for what is better?”). One word carrying two true senses is a known feature of Qurʾānic Arabic. That is a reading on top of the classical one, not against it.",
+              "Answer · the place: al-Suddī and Muqātil say the defeat was in Jordan and Palestine (al-Māwardī, Zād al-Masīr, al-Baḥr al-Muḥīṭ, al-Qurṭubī). That region is the Jordan Rift Valley, and the Dead Sea's shores are “the lowest land-based elevation on Earth”.",
+              "Answer · the history: Antiochus Strategos records that Modestos raised the Byzantine troops garrisoned at Jericho to relieve Jerusalem in 614, and they fled at the sight of the Persian army. Jericho, 258 m below sea level in the Jordan Valley, is the lowest city in the world.",
+              "Don't claim · that a battle was fought “at the Dead Sea”, or a 622 battle there. Heraclius' 622 campaign was in Asia Minor. The defeats the sources name are Antioch (613), Jerusalem (614), and Adhriʿāt–Buṣrā on the Ḥawrān plateau (ʿIkrima, Ibn ʿĀshūr), which are not low.",
+              "Don't claim · that this is a scientific miracle no one could have known. Then the opponent only has to show al-Ṭabarī's “adnā means nearest” and you lose the exchange. Lead with “nearest land” (fully classical); add “and one early opinion puts it in the lowest land on Earth” as a bonus.",
+              "How to say it · “The verse says adnā al-arḍ: the nearest land, by the classical tafsīr. Al-Suddī and Muqātil place it in Jordan and Palestine, and that region also holds the lowest land on Earth, where the Byzantine garrison at Jericho fled in 614. The word fits both.”"
+            ],
+            ["Qurʾān 2:61, 30:3","al-Māwardī, al-Nukat wa-l-ʿUyūn on 30:3","al-Qurṭubī on 30:3","Antiochus Strategos (via Wikipedia, “Sasanian conquest of Jerusalem”)","Wikipedia, “Dead Sea”; “Jericho”"],
+            [],
+            {facts:[["Dead Sea shore","≈ 440 m below sea level: lowest land on Earth"],["Jericho","258 m below sea level: lowest city"],["al-Suddī · Muqātil","defeat in Jordan and Palestine"],["al-Ṭabarī","adnā = aqrab (nearest)"]],
+             shots:[
+              {src:S('mawardi-four-opinions-suddi'),cap:'al-Māwardī on 30:3 (tafsir.app): marked, Ibn ʿAbbās “the edges of al-Shām”, al-Suddī “Jordan and Palestine”'},
+              {src:S('qurtubi-muqatil-adna-aqrab'),cap:'al-Qurṭubī on 30:3 (tafsir.app): marked, Muqātil “in Jordan and Palestine”, and “adnā means nearest”'},
+              {src:S('wiki-dead-sea-lowest'),cap:'Wikipedia, “Dead Sea”: marked, its shores are “the lowest land-based elevation on Earth”'},
+              {src:S('wiki-jericho-lowest-city'),cap:'Wikipedia, “Jericho”: 258 m below sea level in the Jordan Valley, marked, “the lowest city in the world”'},
+              {src:S('wiki-614-jericho-garrison'),cap:'Wikipedia, “Sasanian conquest of Jerusalem” (after Antiochus Strategos): marked, Modestos raises the Byzantine garrison at Jericho, and “they fled, fearing a suicidal battle”'}]})
+        ],
+        {shots:[
+          {src:S('tabari-adna-aqrab'),cap:'al-Ṭabarī on 30:3 (tafsir.app): marked, Ibn ʿAbbās “the edge of al-Shām”, and “adnā means nearest, from dunuww and nearness”'},
+          {src:S('tabari-ikrima-adhriat'),cap:'al-Ṭabarī on 30:3 (tafsir.app): marked, ʿIkrima, “the nearest land at that time was Adhriʿāt; they met there and Rome was defeated”'},
+          {src:S('mawardi-four-opinions-suddi'),cap:'al-Māwardī on 30:3 (tafsir.app): the four opinions on where the defeat was'}]}),
       /* 5. vagueness */
       N(cr(OI),
         "Even so, the verse doesn't say who beat Rome or whom Rome will beat, and the commentators give different explanations. A text that can be read several ways can't fail, so it can't count as a prophecy.",

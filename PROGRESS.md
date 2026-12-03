@@ -528,3 +528,9 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
   - "Why didn't Islam abolish it" branch: Ibn Kathīr on whether mukātaba is obligatory, and ʿUmar whipping Anas over Sīrīn (Bukhārī, Kitāb al-Mukātab).
 - Fixed: *al-Minhāj fī Shuʿab al-Īmān* is by al-Ḥalīmī, not al-Bayhaqī (the existing card had al-Bayhaqī).
 - Fixed in the source: the PDF says the Salaf held mukātaba obligatory; Ibn Kathīr records that most held it recommended and some (ʿAṭāʾ, ʿAmr ibn Dīnār) obligatory.
+
+## 2026-12-03 · Rome prophecy card: "lowest land" and "it doesn't say 3–9" branches
+- Branch 3a "It doesn't say 3 to 9 years": the Prophet ﷺ defined biḍʿ as 3–9 during the wager (al-Ṭabarī from Ibn ʿAbbās; Tirmidhī 3191; Ibn ʿĀshūr), al-Māwardī calls it a naṣṣ (3–10). Marked tafsir.app screenshots.
+- Branch 4a "The lowest land": nearest = classical meaning (al-Ṭabarī "adnā = aqrab", Ubayy's reading adānī); al-Suddī and Muqātil place the defeat in Jordan and Palestine (al-Māwardī, al-Qurṭubī, Zād al-Masīr, al-Baḥr al-Muḥīṭ) = Jordan Rift / Dead Sea (lowest land on Earth); Byzantine garrison at Jericho fled in 614 (Antiochus Strategos). Lists what not to claim (no Dead Sea battle, no 622 battle there, not a "scientific miracle").
+- Fixed: the card had "Ibn ʿAbbās and al-Suddī: Jordan and Palestine". Ibn ʿAbbās says "the edge of al-Shām"; Jordan and Palestine is al-Suddī and Muqātil.
+- 9 new marked hi-res screenshots (tafsir.app, Wikipedia), `shots/rum-tabari-*`, `rum-mawardi-*`, `rum-qurtubi-*`, `rum-ibn-ashur-*`, `rum-wiki-*`.
