@@ -776,6 +776,45 @@ def allowed_origins():
     return {f'http://127.0.0.1:{p}', f'http://localhost:{p}', 'https://damandam.github.io'}
 
 
+def handle_grade(req):
+    q = str(req.get('question') or '').strip()
+    rubric = str(req.get('rubric') or '').strip()
+    ans = str(req.get('answer') or '').strip()
+    if not q or not ans:
+        return 400, {'error': 'Please write an answer first.'}
+    bin_path = find_bin('claude', 'CLAUDE_BIN')
+    if not bin_path:
+        return 503, {'error': 'Claude CLI not found. Start Claude login or use Self-Grade mode.'}
+    prompt = (
+        'You are a strict, encouraging Islamic Online University (IOU) IAQD 102 Aqeedah exam grader.\n'
+        'Grade the student answer ONLY against the official textbook rubric below.\n'
+        'Return ONLY valid JSON (no markdown fences) with keys:\n'
+        '{"score": <integer 0-10>, "verdict": "<Excellent|Good|Partial|Needs Review>", '
+        '"got_right": ["..."], "missing": ["..."], "tip": "<1-2 sentence concrete exam tip>"}\n\n'
+        f'QUESTION: {q}\n\nOFFICIAL RUBRIC / MODEL ANSWER: {rubric}\n\nSTUDENT ANSWER: {ans}\n'
+    )
+    cmd = [bin_path, '-p', '--model', 'haiku', '--output-format', 'text', '--no-session-persistence']
+    try:
+        res = subprocess.run(
+            cmd, input=prompt, capture_output=True, text=True,
+            encoding='utf-8', errors='replace', env=claude_env('default'), timeout=45
+        )
+        raw = (res.stdout or '').strip()
+        m = re.search(r'\{[\s\S]*\}', raw)
+        if not m:
+            return 200, {'score': 5, 'verdict': 'Graded', 'got_right': [], 'missing': [], 'tip': raw[:500] or 'Could not parse JSON; compare with the model answer.'}
+        data = json.loads(m.group(0))
+        return 200, {
+            'score': max(0, min(10, int(data.get('score', 0)))),
+            'verdict': str(data.get('verdict') or 'Graded'),
+            'got_right': [str(x) for x in (data.get('got_right') or [])][:5],
+            'missing': [str(x) for x in (data.get('missing') or [])][:5],
+            'tip': str(data.get('tip') or ''),
+        }
+    except Exception as e:
+        return 500, {'error': f'AI grader error: {e}'}
+
+
 class Handler(http.server.SimpleHTTPRequestHandler):
     def _cors(self):
         origin = self.headers.get('Origin')
@@ -827,13 +866,16 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         if origin and origin not in allowed_origins():
             return self._json(403, {'error': 'forbidden origin'})
         route = self.path.split('?')[0]
-        if route in ('/ask', '/ask/login', '/ask/key', '/ui/push', '/ui/ack'):
+        if route in ('/ask', '/ask/login', '/ask/key', '/ui/push', '/ui/ack', '/api/grade'):
             try:
                 req = self._body()
                 if not isinstance(req, dict):
                     raise ValueError
             except (ValueError, TypeError):
                 return self._json(400, {'error': 'bad request'})
+            if route == '/api/grade':
+                code, payload = handle_grade(req)
+                return self._json(code, payload)
             if route == '/ui/push':
                 return self._json(200, ui_push(
                     str(req.get('client') or ''),

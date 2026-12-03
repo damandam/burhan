@@ -19,7 +19,8 @@ const card=c=>Array.isArray(c)?{h:c[0],short:c[1],sub:c[1],p:[].concat(c[2]||c[1
 const sh=c=>Array.isArray(c)?{src:'media/'+c[0],cap:c[1]||''}:c;
 const q=e=>Array.isArray(e)?{en:e[0],ref:e[1],ar:e[2]}:e;
 window.cur={
-  ex(key,o){ const m=find(key); const mapVis=v=>v?Object.assign({},v,v.items&&v.kind!=='taxonomy'&&v.kind!=='flashcards'?{items:v.items.map(card)}:{},v.left?{left:{title:v.left.title,items:v.left.items.map(card)},right:{title:v.right.title,items:v.right.items.map(card)}}:{}):undefined;
+  ex(key,o){ const m=find(key); const rawKinds={taxonomy:1,flashcards:1,vocab:1,'vocab-test':1,'ai-written':1,quiz:1,matrix:1,chess:1,syllogism:1,intuition:1,stage:1};
+    const mapVis=v=>v?Object.assign({},v,v.items&&!rawKinds[v.kind]?{items:v.items.map(card)}:{},v.left?{left:{title:v.left.title,items:v.left.items.map(card)},right:{title:v.right.title,items:v.right.items.map(card)}}:{}):undefined;
     const vis=mapVis(o.visual), visuals=o.visuals?o.visuals.map(mapVis):undefined;
     topic(key.split('/'),{title:o.title,k:o.k||'',blurb:o.blurb||'',article:{type:'explainer',intro:o.intro,visual:vis,visuals:visuals,cards:(o.cards||[]).map(card),evidence:(o.evidence||[]).map(q),sum:o.sum,credit:o.credit||m.credit,link:o.link||m.link}}); },
   deb(key,o){ const m=find(key);
