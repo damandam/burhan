@@ -520,3 +520,11 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 - Replaced the low-quality viewport crops in `topics/2026-12-03-rum-prophecy.js` with the original full-resolution scans (X images opened at full size, OpenIslam attachments), 26 in all.
 - Marked the key lines on each scan (yellow highlight + red frame, from OCR line boxes): Tuḥfa, al-Albānī, Ibn Ḥibbān, Tahdhīb, Aḥmad's ʿIlal, Ibn ʿAdī, al-Dhahabī, al-Dāraquṭnī, al-Būṣīrī, al-Muḥarrar, Ibn Ḥajar, Ibn al-Jawzī, Ibn Kathīr, al-Ṭabarī/Zād, Tirmidhī 3194, Tesei, Mawsūʿat al-Tafsīr. Scans that already had highlights are kept as they were, at full resolution.
 - Removed the old `shots/rum-x*` and `shots/rum-oi*` crops.
+
+## 2026-12-03 · Slavery card: coercion sources from Noel's PDF
+- New `topics/2026-12-03-slavery-coercion.js` (AFTER hook, the Slavery debate map at islam/morality/slavery/map):
+  - "Islam allowed sex slavery" branch: Bukhārī 6949 (ʿUmar flogs and exiles the state slave who raped a khumus slave girl, she is not punished) with scan `shots/slavery-bukhari-6949-umar-flogs-rapist.webp`, al-Zuhrī's fine + ḥadd, al-Mughnī 12/347–348, the forced-prostitution clause of 24:33 with Muslim 3029.
+  - "Slaves were just property" branch: Qurʾān 4:36.
+  - "Why didn't Islam abolish it" branch: Ibn Kathīr on whether mukātaba is obligatory, and ʿUmar whipping Anas over Sīrīn (Bukhārī, Kitāb al-Mukātab).
+- Fixed: *al-Minhāj fī Shuʿab al-Īmān* is by al-Ḥalīmī, not al-Bayhaqī (the existing card had al-Bayhaqī).
+- Fixed in the source: the PDF says the Salaf held mukātaba obligatory; Ibn Kathīr records that most held it recommended and some (ʿAṭāʾ, ʿAmr ibn Dīnār) obligatory.
