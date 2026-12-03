@@ -534,3 +534,11 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 - Branch 4a "The lowest land": nearest = classical meaning (al-Ṭabarī "adnā = aqrab", Ubayy's reading adānī); al-Suddī and Muqātil place the defeat in Jordan and Palestine (al-Māwardī, al-Qurṭubī, Zād al-Masīr, al-Baḥr al-Muḥīṭ) = Jordan Rift / Dead Sea (lowest land on Earth); Byzantine garrison at Jericho fled in 614 (Antiochus Strategos). Lists what not to claim (no Dead Sea battle, no 622 battle there, not a "scientific miracle").
 - Fixed: the card had "Ibn ʿAbbās and al-Suddī: Jordan and Palestine". Ibn ʿAbbās says "the edge of al-Shām"; Jordan and Palestine is al-Suddī and Muqātil.
 - 9 new marked hi-res screenshots (tafsir.app, Wikipedia), `shots/rum-tabari-*`, `rum-mawardi-*`, `rum-qurtubi-*`, `rum-ibn-ashur-*`, `rum-wiki-*`.
+
+## 2026-12-03 · The Prophet's ﷺ last words: "The prayer, and those your right hands possess"
+- New card `islam/prophet/last-words-prayer-and-slaves` (`topics/2026-12-03-last-words-slaves.js`), also mounted in islam/morality/slavery.
+  - Root: Anas (Ibn Mājah 2697, Aḥmad 11945), Umm Salama (Ibn Mājah 1625, Aḥmad 25888, 26050, al-Ṭabarānī), ʿAlī (Abū Dāwūd 5156, Aḥmad 572, al-Adab al-Mufrad 158).
+  - Branch "single weak report": several Companions; al-Arnaʾūṭ, Musnad 44/315: ṣaḥīḥ li-ghayrihi.
+  - Branch "mā malakat = sex slaves": mā is gender-neutral; Qurʾān 24:31 (a woman's slaves), 24:58, 4:36; ʿAlī's "fear Allah regarding them".
+- Slavery card, "Slaves were just property" branch: one point on the corroboration + isnād map and grade screenshots.
+- Screenshots from Noel's isnād map: `shots/last-words-*.webp` (5). The AI-written grammar note was used as an argument only, not as a screenshot.
