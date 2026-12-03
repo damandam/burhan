@@ -331,6 +331,40 @@ main{position:relative;z-index:2}
 .vis-stage .st-img{display:block;width:100%;border:0;background:transparent;padding:14px;cursor:zoom-in}
 .vis-stage .st-img img{display:block;width:100%;max-height:460px;object-fit:contain;margin:0 auto}
 .vis-stage figcaption{padding:10px 16px 14px;font-size:13.5px;line-height:1.5;color:#3d362b;border-top:1px solid rgba(26,23,18,.12)}
+/* interactive exam quiz & active-recall flashcard deck */
+.vis-quiz,.vis-fc{margin:22px 0;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.025);overflow:hidden}
+.vq-bar,.vfc-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px 16px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--line)}
+.vq-title,.vfc-title{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--paper)}
+.vq-stats,.vfc-ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.vq-score{font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-weight:600}
+.vq-btn,.vfc-btn{font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:4px;border:1px solid var(--line);background:transparent;color:var(--paper);cursor:pointer;transition:border-color .2s,background .2s}
+.vq-btn:hover,.vfc-btn:hover,.vq-btn.on,.vfc-btn.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.vq-list,.vfc-list{display:grid;gap:12px;padding:16px}
+.vq-q{border:1px solid var(--line);border-radius:6px;padding:15px 17px;background:rgba(11,11,13,.45)}
+.vq-q.hidden-q,.vfc-card.hidden-q{display:none}
+.vq-qhead{display:flex;gap:10px;align-items:baseline;margin-bottom:10px}
+.vq-num{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--accent);min-width:30px}
+.vq-tag{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin-left:auto}
+.vq-stem{font-family:var(--serif);font-size:18.5px;line-height:1.35;color:var(--paper);font-weight:500;margin:0 0 12px}
+.vq-opts{display:grid;gap:8px}
+.vq-opt{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;padding:10px 13px;border:1px solid var(--line);border-radius:5px;background:rgba(255,255,255,.02);color:rgba(236,226,200,.9);font-size:14.5px;line-height:1.45;cursor:pointer;transition:border-color .18s,background .18s}
+.vq-opt:hover:not(:disabled){border-color:var(--accent);background:rgba(255,255,255,.05)}
+.vq-opt .ol{font-weight:700;color:var(--accent);min-width:18px}
+.vq-opt.ok{border-color:#3fb58a;background:rgba(63,181,138,.16);color:#d7f7ea}
+.vq-opt.ok .ol{color:#5bd1a6}
+.vq-opt.bad{border-color:#d97a62;background:rgba(217,122,98,.16);color:#fbdcd3}
+.vq-opt.bad .ol{color:#e69b86}
+.vq-exp{display:none;margin-top:11px;padding:11px 13px;border-radius:5px;background:rgba(255,255,255,.035);border-left:3px solid var(--accent);font-size:14px;line-height:1.55;color:rgba(236,226,200,.86)}
+.vq-exp.show{display:block}
+.vq-exp small{display:block;margin-top:6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.vfc-card{border:1px solid var(--line);border-radius:6px;padding:14px 16px;background:rgba(11,11,13,.45);border-left:3px solid var(--accent)}
+.vfc-card.got{border-left-color:#3fb58a}.vfc-card.rev{border-left-color:#d97a62}
+.vfc-top{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-bottom:6px}
+.vfc-q{font-family:var(--serif);font-size:18.5px;line-height:1.35;color:var(--paper);margin:0 0 10px}
+.vfc-ans{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:14.5px;line-height:1.6;color:rgba(236,226,200,.88)}
+.vfc-ans.show{display:block}
+.vfc-ans small{display:block;margin-top:6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.vfc-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 @media (max-width:760px){.dr-cmp,.vis-intuition{grid-template-columns:1fr}.vis-syl .pr{grid-template-columns:36px 1fr}.vis-syl .deny{grid-column:1 / -1}.pcard{grid-template-columns:26px 1fr;gap:10px;padding:14px}}
 .doc{margin:24px 0;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#ece2c8;color:#1a1712}
 .doc figcaption{font-size:10px;letter-spacing:.22em;text-transform:uppercase;padding:10px 16px;background:#1a1712;color:#ece2c8}
@@ -429,7 +463,7 @@ main{position:relative;z-index:2}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script>window.TOPICS=[];window.topic=(path,node)=>TOPICS.push({path,node});</script>
 <script>/* load topic files fresh every time */
-['sections','burhan-lib','trinity-logic','christology-qua','received-authority','quran-preservation','bible-preservation','atheism','remaining','library','curated-lib','curated-creed','curated-quran','curated-hadith','curated-proofs','curated-law','curated-general','curated-christianity','curated-misc','curated-dr-hadith','curated-dr-quran','curated-dr-christianity','curated-av','curated-media','curated-dr-rest','curated-av1','curated-av2','curated-av3','curated-enrich','curated-remap','curated-organise','aisha','zaynab','safiyya','polygyny','forced-marriage','marriage-rest','war','qurayza','war-rest','slavery','women','apostasy','prophet','sects','proofs','creed-governance','creed-attributes','creed-rest','quran-block1','quran-block2','quran-block3','quran-block4','hadith-block1','hadith-block2','hadith-block3','hadith-block4','hadith-block5','hadith-block6','hadith-block7','hadith-block8','hadith-block9','quran-av1','quran-av2','quran-av3','quran-av4','quran-av5','quran-av6','quran-av7','quran-av8','quran-av9','christ-av1','islam-av1','islam-av2','islam-av3','enrich-islam1','enrich-other1','enrich-church1','enrich-christ-practice','enrich-christ-jesus-de','enrich-christ-jesus-dr','enrich-islam-proofs','enrich-christ-rest','islam-av4','islam-av5','christ-av2-child1','christ-av3-child2','christ-av5-contradictions','christ-av8-bible-science','christ-av4-prophet-bible','christ-av6-paul','christ-av7-corrects-slavery','christ-av10-endtimes-adulteress','christ-av11-misc','scans-batch1','pdf-enrichment1','scans-batch2','pdf-enrichment2','prophet-tribal-call','av1-media-islam','gospel-authorship-playbook','no-trinity-before-nicaea','visual-audit-1-misc','visual-audit-2-morality','visual-audit-3-creed','visual-audit-4-prophet-sects','visual-audit-5a-hadith','visual-audit-5b-hadith','visual-audit-6a-quran','visual-audit-6b-quran','av1-media-christ','ia-subthreads','dr-uncovered-islam','dr-uncovered-christ','dr-batch5-islam','dr-batch5-christ','block6-ia-av-scans','playbook-depth-upgrade','dr-batch8-quran','dr-batch8-dilemma','av2-wave1-islam','av2-wave1-christ','av2-wave2-christ','av2-wave3-mss','av2-wave3-patristic','av2-wave2a-islam','av2-wave2b-islam','trinity-modal','ot-trinity-angel-playbook','islamic-dilemma-playbook','jesus-slept-playbook','two-natures-playbook','gospel-divinity','shamoun-ot-trinity','otj-lib','otj-isaiah53','otj-messiah','otj-psalms','otj-covenant','otj-method','otj-isaiah53-oma','otj-mounts','2026-11-25-hahn-unter-dem-thron','2026-11-25-a3-block1','2026-11-25-a3-block2','2026-11-25-a3-block3','2026-11-25-a3-block4','2026-11-25-a3-block5','2026-11-25-a3-block6','2026-11-25-a3-block7','2026-11-25-a3-block8','2026-11-25-a3-block9','2026-11-25-a3-block10','2026-11-25-a3-block11','2026-11-25-a3-block12','2026-11-25-a3-block13','2026-11-25-a3-block14','2026-11-25-a3-block15','2026-11-25-a3-block16','2026-11-25-a3-nachtrag1','2026-11-25-a3-block17','2026-11-25-a3-block18','2026-11-25-a3-block19','2026-11-26-hadith-widersprueche','2026-11-26-salomo-ameise','2026-11-26-jawniyya-beruehrung','2026-11-26-neun-zeichen','2026-11-26-kreuzigung-argumente','2026-11-26-a3-block20','2026-11-26-a3-block21','2026-11-26-a4-block1','2026-11-26-a4-block2','2026-11-27-trinity-indexical','2026-11-27-trinity-experiential','2026-11-27-trinity-who-says-i','mark-13-32-hour-playbook','2026-11-28-quran-5-73-third-of-three','2026-11-28-allah-acts-in-time','2026-11-28-trinity-counting-god','sent-with-the-sword-playbook','2026-11-29-christianity-gap-fill','2026-11-30-proving-god-1','2026-11-30-proving-god-2','2026-11-30-proving-god-visuals','hijab-phd-masterclass-1','hijab-phd-masterclass-2','hijab-phd-masterclass-3a','hijab-phd-masterclass-3b'].forEach(f=>document.write('<script src="topics/'+f+'.js?v='+Date.now()+'"><\/script>'));</script>
+['sections','burhan-lib','trinity-logic','christology-qua','received-authority','quran-preservation','bible-preservation','atheism','remaining','library','curated-lib','curated-creed','curated-quran','curated-hadith','curated-proofs','curated-law','curated-general','curated-christianity','curated-misc','curated-dr-hadith','curated-dr-quran','curated-dr-christianity','curated-av','curated-media','curated-dr-rest','curated-av1','curated-av2','curated-av3','curated-enrich','curated-remap','curated-organise','aisha','zaynab','safiyya','polygyny','forced-marriage','marriage-rest','war','qurayza','war-rest','slavery','women','apostasy','prophet','sects','proofs','creed-governance','creed-attributes','creed-rest','quran-block1','quran-block2','quran-block3','quran-block4','hadith-block1','hadith-block2','hadith-block3','hadith-block4','hadith-block5','hadith-block6','hadith-block7','hadith-block8','hadith-block9','quran-av1','quran-av2','quran-av3','quran-av4','quran-av5','quran-av6','quran-av7','quran-av8','quran-av9','christ-av1','islam-av1','islam-av2','islam-av3','enrich-islam1','enrich-other1','enrich-church1','enrich-christ-practice','enrich-christ-jesus-de','enrich-christ-jesus-dr','enrich-islam-proofs','enrich-christ-rest','islam-av4','islam-av5','christ-av2-child1','christ-av3-child2','christ-av5-contradictions','christ-av8-bible-science','christ-av4-prophet-bible','christ-av6-paul','christ-av7-corrects-slavery','christ-av10-endtimes-adulteress','christ-av11-misc','scans-batch1','pdf-enrichment1','scans-batch2','pdf-enrichment2','prophet-tribal-call','av1-media-islam','gospel-authorship-playbook','no-trinity-before-nicaea','visual-audit-1-misc','visual-audit-2-morality','visual-audit-3-creed','visual-audit-4-prophet-sects','visual-audit-5a-hadith','visual-audit-5b-hadith','visual-audit-6a-quran','visual-audit-6b-quran','av1-media-christ','ia-subthreads','dr-uncovered-islam','dr-uncovered-christ','dr-batch5-islam','dr-batch5-christ','block6-ia-av-scans','playbook-depth-upgrade','dr-batch8-quran','dr-batch8-dilemma','av2-wave1-islam','av2-wave1-christ','av2-wave2-christ','av2-wave3-mss','av2-wave3-patristic','av2-wave2a-islam','av2-wave2b-islam','trinity-modal','ot-trinity-angel-playbook','islamic-dilemma-playbook','jesus-slept-playbook','two-natures-playbook','gospel-divinity','shamoun-ot-trinity','otj-lib','otj-isaiah53','otj-messiah','otj-psalms','otj-covenant','otj-method','otj-isaiah53-oma','otj-mounts','2026-11-25-hahn-unter-dem-thron','2026-11-25-a3-block1','2026-11-25-a3-block2','2026-11-25-a3-block3','2026-11-25-a3-block4','2026-11-25-a3-block5','2026-11-25-a3-block6','2026-11-25-a3-block7','2026-11-25-a3-block8','2026-11-25-a3-block9','2026-11-25-a3-block10','2026-11-25-a3-block11','2026-11-25-a3-block12','2026-11-25-a3-block13','2026-11-25-a3-block14','2026-11-25-a3-block15','2026-11-25-a3-block16','2026-11-25-a3-nachtrag1','2026-11-25-a3-block17','2026-11-25-a3-block18','2026-11-25-a3-block19','2026-11-26-hadith-widersprueche','2026-11-26-salomo-ameise','2026-11-26-jawniyya-beruehrung','2026-11-26-neun-zeichen','2026-11-26-kreuzigung-argumente','2026-11-26-a3-block20','2026-11-26-a3-block21','2026-11-26-a4-block1','2026-11-26-a4-block2','2026-11-27-trinity-indexical','2026-11-27-trinity-experiential','2026-11-27-trinity-who-says-i','mark-13-32-hour-playbook','2026-11-28-quran-5-73-third-of-three','2026-11-28-allah-acts-in-time','2026-11-28-trinity-counting-god','sent-with-the-sword-playbook','2026-11-29-christianity-gap-fill','2026-11-30-proving-god-1','2026-11-30-proving-god-2','2026-11-30-proving-god-visuals','hijab-phd-masterclass-1','hijab-phd-masterclass-2','hijab-phd-masterclass-3a','hijab-phd-masterclass-3b','noel-aqeedah2-midterm-1','noel-aqeedah2-midterm-2','noel-aqeedah2-midterm-exam','noel-aqeedah2-final'].forEach(f=>document.write('<script src="topics/'+f+'.js?v='+Date.now()+'"><\/script>'));</script>
 <script>
 /* ============ DATA (demo) ============ */
 const DATA = {
@@ -859,6 +893,32 @@ function renderRichVisual(v){
   if(v.kind==='stage'){
     return `<figure class="vis-stage"><div class="st-bar"><span>${esc(v.title||'Visual diagram')}</span><span>Tap to zoom ⤢</span></div><button class="st-img shot-btn" data-src="${esc(v.src||'')}" data-cap="${esc(v.cap||'')}" aria-label="Enlarge diagram"><img src="${esc(v.src||'')}" alt="${esc(v.cap||'')}" loading="lazy"></button>${v.cap?`<figcaption>${linkify(v.cap)}</figcaption>`:''}</figure>`;
   }
+  if(v.kind==='quiz'){
+    const qid=v.id||('q_'+Math.random().toString(36).slice(2,8));
+    let saved={}; try{ saved=JSON.parse(localStorage.getItem('burhan_quiz_'+qid)||'{}'); }catch(e){}
+    const qs=v.questions||[];
+    let right=0, ans=0;
+    const rows=qs.map((q,i)=>{
+      const pick=saved[i]; const done=pick!==undefined;
+      if(done){ ans++; if(pick===q.a) right++; }
+      const opts=(q.opts||[]).map((o,oi)=>{
+        const cls=done?(oi===q.a?' ok':(oi===pick?' bad':'')):'';
+        return `<button class="vq-opt${cls}" data-qi="${i}" data-oi="${oi}" data-ok="${q.a}" ${done?'disabled':''}><span class="ol">${String.fromCharCode(65+oi)}</span><span>${esc(o)}</span></button>`;
+      }).join('');
+      return `<div class="vq-q${done?(pick===q.a?' is-ok':' is-bad'):''}" data-qi="${i}"><div class="vq-qhead"><span class="vq-num">Q${i+1}</span>${q.tag?`<span class="vq-tag">${esc(q.tag)}</span>`:''}</div><p class="vq-stem">${esc(q.q)}</p><div class="vq-opts">${opts}</div><div class="vq-exp${done?' show':''}">${linkify(q.exp||'')}${q.ref?`<small>Ref: ${esc(q.ref)}</small>`:''}</div></div>`;
+    }).join('');
+    return `<section class="vis-quiz" data-qid="${esc(qid)}" data-total="${qs.length}"><div class="vq-bar"><div class="vq-title">${esc(v.title||'Practice Quiz')}</div><div class="vq-stats"><span class="vq-score">Score: ${right} / ${qs.length} (${qs.length?Math.round(right*100/qs.length):0}%)</span><button class="vq-btn vq-missed" type="button">Missed only</button><button class="vq-btn vq-reset" type="button">Reset</button></div></div><div class="vq-list">${rows}</div></section>`;
+  }
+  if(v.kind==='flashcards'){
+    const fid=v.id||('fc_'+Math.random().toString(36).slice(2,8));
+    let saved={}; try{ saved=JSON.parse(localStorage.getItem('burhan_fc_'+fid)||'{}'); }catch(e){}
+    const items=v.items||[];
+    const rows=items.map((it,i)=>{
+      const st=saved[i]||'';
+      return `<div class="vfc-card ${st}" data-fi="${i}"><div class="vfc-top"><span class="vq-num">${esc(it.num||('Q'+(i+1)))}</span>${it.tag?`<span class="vq-tag">${esc(it.tag)}</span>`:''}</div><p class="vfc-q">${esc(it.q)}</p><div class="vfc-actions"><button class="vfc-btn vfc-toggle" type="button">Show answer</button><button class="vfc-btn vfc-mark${st==='got'?' on':''}" data-st="got" type="button">Got it ✓</button><button class="vfc-btn vfc-mark${st==='rev'?' on':''}" data-st="rev" type="button">Review ↻</button></div><div class="vfc-ans">${linkify(it.a||'')}${it.ref?`<small>Ref: ${esc(it.ref)}</small>`:''}</div></div>`;
+    }).join('');
+    return `<section class="vis-fc" data-fid="${esc(fid)}"><div class="vfc-bar"><div class="vfc-title">${esc(v.title||'Study Questions')}</div><div class="vfc-ctrl"><button class="vfc-btn vfc-all" type="button">Reveal all</button><button class="vfc-btn vfc-hide" type="button">Hide all</button><button class="vfc-btn vfc-onlyrev" type="button">Needs review</button></div></div><div class="vfc-list">${rows}</div></section>`;
+  }
   return '';
 }
 function proofBodyHTML(m){
@@ -1055,7 +1115,64 @@ qEl.addEventListener('input',()=>{ const s=qEl.value.trim().toLowerCase(); if(s.
   rEl.classList.add('on');
   rEl.querySelectorAll('button').forEach(b=>b.onclick=()=>{ rEl.classList.remove('on'); qEl.value=''; qEl.blur(); go(SEARCH[+b.dataset.i].path); }); });
 qEl.addEventListener('keydown',e=>{ if(e.key==='Enter'){ const b=rEl.querySelector('button'); if(b) b.click(); } if(e.key==='Escape'){ rEl.classList.remove('on'); qEl.blur(); e.stopPropagation(); } });
-document.addEventListener('click',e=>{ if(!e.target.closest('.search')) rEl.classList.remove('on'); });
+document.addEventListener('click',e=>{
+  if(!e.target.closest('.search')) rEl.classList.remove('on');
+  const qOpt=e.target.closest('.vq-opt');
+  if(qOpt && !qOpt.disabled){
+    const box=qOpt.closest('.vis-quiz'), qCard=qOpt.closest('.vq-q');
+    const qid=box.dataset.qid, qi=+qOpt.dataset.qi, oi=+qOpt.dataset.oi, ok=+qOpt.dataset.ok;
+    let st={}; try{ st=JSON.parse(localStorage.getItem('burhan_quiz_'+qid)||'{}'); }catch(err){}
+    st[qi]=oi; try{ localStorage.setItem('burhan_quiz_'+qid, JSON.stringify(st)); }catch(err){}
+    qCard.querySelectorAll('.vq-opt').forEach((b,idx)=>{ b.disabled=true; if(idx===ok) b.classList.add('ok'); else if(idx===oi) b.classList.add('bad'); });
+    qCard.classList.add(oi===ok?'is-ok':'is-bad');
+    qCard.querySelector('.vq-exp').classList.add('show');
+    const tot=+box.dataset.total||1, r=box.querySelectorAll('.vq-q.is-ok').length;
+    box.querySelector('.vq-score').textContent=`Score: ${r} / ${tot} (${Math.round(r*100/tot)}%)`;
+    return;
+  }
+  const qMiss=e.target.closest('.vq-missed');
+  if(qMiss){
+    const box=qMiss.closest('.vis-quiz'); qMiss.classList.toggle('on');
+    const on=qMiss.classList.contains('on');
+    box.querySelectorAll('.vq-q').forEach(c=>c.classList.toggle('hidden-q', on && !c.classList.contains('is-bad')));
+    return;
+  }
+  const qRes=e.target.closest('.vq-reset');
+  if(qRes){
+    const box=qRes.closest('.vis-quiz'), qid=box.dataset.qid, tot=+box.dataset.total||0;
+    try{ localStorage.removeItem('burhan_quiz_'+qid); }catch(err){}
+    box.querySelectorAll('.vq-q').forEach(c=>{ c.classList.remove('is-ok','is-bad','hidden-q'); c.querySelectorAll('.vq-opt').forEach(b=>{ b.disabled=false; b.classList.remove('ok','bad'); }); c.querySelector('.vq-exp').classList.remove('show'); });
+    box.querySelector('.vq-missed').classList.remove('on');
+    box.querySelector('.vq-score').textContent=`Score: 0 / ${tot} (0%)`;
+    return;
+  }
+  const fTog=e.target.closest('.vfc-toggle');
+  if(fTog){
+    const ans=fTog.closest('.vfc-card').querySelector('.vfc-ans');
+    ans.classList.toggle('show'); fTog.textContent=ans.classList.contains('show')?'Hide answer':'Show answer';
+    return;
+  }
+  const fMk=e.target.closest('.vfc-mark');
+  if(fMk){
+    const card=fMk.closest('.vfc-card'), box=fMk.closest('.vis-fc'), fid=box.dataset.fid, fi=+card.dataset.fi, val=fMk.dataset.st;
+    const same=card.classList.contains(val);
+    card.classList.remove('got','rev'); card.querySelectorAll('.vfc-mark').forEach(b=>b.classList.remove('on'));
+    let st={}; try{ st=JSON.parse(localStorage.getItem('burhan_fc_'+fid)||'{}'); }catch(err){}
+    if(!same){ card.classList.add(val); fMk.classList.add('on'); st[fi]=val; } else delete st[fi];
+    try{ localStorage.setItem('burhan_fc_'+fid, JSON.stringify(st)); }catch(err){}
+    return;
+  }
+  const fAll=e.target.closest('.vfc-all'), fHide=e.target.closest('.vfc-hide'), fRev=e.target.closest('.vfc-onlyrev');
+  if(fAll||fHide){
+    const show=!!fAll;
+    (fAll||fHide).closest('.vis-fc').querySelectorAll('.vfc-card').forEach(c=>{ c.querySelector('.vfc-ans').classList.toggle('show',show); c.querySelector('.vfc-toggle').textContent=show?'Hide answer':'Show answer'; });
+    return;
+  }
+  if(fRev){
+    fRev.classList.toggle('on'); const on=fRev.classList.contains('on');
+    fRev.closest('.vis-fc').querySelectorAll('.vfc-card').forEach(c=>c.classList.toggle('hidden-q', on && c.classList.contains('got')));
+  }
+});
 
 function bind(v){
   v.querySelectorAll('.card:not(.soon)').forEach(c=>c.onclick=()=>go([...path,c.dataset.k],c));
