@@ -68,16 +68,20 @@ card('islam/proofs/d-ia-prophecies-1/t-roman-prophecy',{
             ["al-Mubārakfūrī, Tuḥfat al-Aḥwadhī 8/206–207","Ibn Ḥibbān, al-Majrūḥīn 2/176","Ibn al-Jawzī, al-Mawḍūʿāt","Ibn Ḥajar, Taʿrīf Ahl al-Taqdīs; Tahdhīb al-Tahdhīb","al-Dhahabī, Mīzān al-Iʿtidāl","al-Bayhaqī, al-Sunan al-Kubrā 2/126; 7/66; 7/369","al-Hilālī & Naṣr, al-Istīʿāb fī Bayān al-Asbāb"],
             [],
             {shots:[
-              {src:S('x09-mubarakfuri-tuhfa-atiyyah'),cap:'al-Mubārakfūrī, Tuḥfat al-Aḥwadhī: three problems with ʿAṭiyya (via Reasoned Islam)'},
-              {src:S('x10-albani-mujam-atiyyah-kalbi'),cap:'ʿAṭiyya took tafsīr from al-Kalbī and called him “Abu Saʿīd”'},
-              {src:S('oi07-ibn-hibban-atiyyah-kalbi-abu-said'),cap:'Ibn Ḥibbān (al-Majrūḥīn 2/176), quoted by Muṣṭafā al-ʿAdawī: the “Abu Saʿīd” trick'},
-              {src:S('x13-scan-ibn-abi-hatim-jarh-majruhin'),cap:'Scan wall: Ibn Abī Ḥātim, al-Jarḥ wa-l-Taʿdīl; Ibn Ḥibbān, al-Majrūḥīn'},
-              {src:S('x14-scan-ibn-adi-kamil'),cap:'Scan wall: Ibn ʿAdī, al-Kāmil fī Ḍuʿafāʾ al-Rijāl'},
-              {src:S('x25-scan-dhahabi-mizan'),cap:'Scan wall: al-Dhahabī, Mīzān al-Iʿtidāl'},
-              {src:S('x23-scan-ibn-hajar-tarif-ahl-taqdis'),cap:'Ibn Ḥajar, Taʿrīf Ahl al-Taqdīs: “notorious for ugly tadlīs”'},
-              {src:S('x26-ibn-jawzi-mawduat'),cap:'Ibn al-Jawzī: “As for ʿAṭiyya, everyone has weakened him”'},
-              {src:S('x27-ibn-hajar-tahdhib-kalbi'),cap:'Ibn Ḥajar, Tahdhīb al-Tahdhīb on ʿAṭiyya and al-Kalbī'},
-              {src:S('oi01-istiab-abu-said-very-weak'),cap:'al-Istīʿāb fī Bayān al-Asbāb: the Abu Saʿīd report graded ḍaʿīf jiddan'}
+              {src:S('tuhfa-atiyya-three-problems'),cap:'al-Mubārakfūrī, Tuḥfat al-Aḥwadhī: marked, the three problems with ʿAṭiyya (weak, mudallis, Shīʿī)'},
+              {src:S('albani-atiyya-ugly-tadlis'),cap:'al-Albānī, Muʿjam Asāmī al-Ruwāt: marked, ʿAṭiyya’s “ugly tadlīs”, calling al-Kalbī “Abu Saʿīd”'},
+              {src:S('ibn-hibban-majruhin-abu-said-kalbi'),cap:'Ibn Ḥibbān, al-Majrūḥīn 2/176 (via al-ʿAdawī): marked, he sat with al-Kalbī and narrated from him as “Abu Saʿīd”'},
+              {src:S('tahdhib-atiyya-kalbi-abu-said'),cap:'Ibn Ḥajar, Tahdhīb al-Tahdhīb: marked, Aḥmad and Ibn Ḥibbān on the al-Kalbī / “Abu Saʿīd” trick'},
+              {src:S('ahmad-ilal-atiyya-kalbi'),cap:'al-Jāmiʿ li-ʿUlūm al-Imām Aḥmad: marked, Aḥmad: “weak in ḥadīth”, he took tafsīr from al-Kalbī as “Abu Saʿīd”; al-Kalbī: “ʿAṭiyya gave me the kunya Abu Saʿīd”'},
+              {src:S('ibn-adi-kamil-atiyya'),cap:'Ibn ʿAdī, al-Kāmil fī Ḍuʿafāʾ al-Rijāl: marked, the entry on ʿAṭiyya al-ʿAwfī'},
+              {src:S('mawsua-mahdi-atiyya-entry'),cap:'Mawsūʿat Aḥādīth al-Mahdī: marked, the critics’ verdicts on ʿAṭiyya collected'},
+              {src:S('dhahabi-mughni-mujma-ala-daifih'),cap:'al-Dhahabī, al-Mughnī fī al-Ḍuʿafāʾ: marked, “there is agreement on his weakness”'},
+              {src:S('daraqutni-laysa-bi-qawi'),cap:'al-Dāraquṭnī (Man takallama fīhi): marked, “not strong”, “confused in ḥadīth”'},
+              {src:S('busiri-ithaf-atiyya-daif'),cap:'al-Būṣīrī, Itḥāf al-Khiyara: marked, “this chain contains ʿAṭiyya, who is weak”'},
+              {src:S('muharrar-atiyya-daif'),cap:'al-Muḥarrar (Ibn ʿAbd al-Hādī): marked, ʿAṭiyya graded weak'},
+              {src:S('ibn-hajar-tarif-tadlis-qabih'),cap:'Ibn Ḥajar, Taʿrīf Ahl al-Taqdīs no. 122: marked, “weak, notorious for ugly tadlīs”'},
+              {src:S('ibn-jawzi-daafahu-al-kull'),cap:'Ibn al-Jawzī, al-Mawḍūʿāt: marked, “as for ʿAṭiyya, everyone has weakened him”'},
+              {src:S('istiab-abu-said-daif-jiddan'),cap:'al-Istīʿāb fī Bayān al-Asbāb: the Abu Saʿīd report graded ḍaʿīf jiddan (highlight in the original)'}
             ],
             visual:{kind:'steps',items:[
               ["Abu Saʿīd al-Khudrī dies","the Companion ʿAṭiyya really had heard from"],
@@ -99,11 +103,12 @@ card('islam/proofs/d-ia-prophecies-1/t-roman-prophecy',{
             ["al-Ṭabarī, Jāmiʿ al-Bayān 20/71","al-Bayhaqī, Dalāʾil al-Nubuwwa","al-Dāraquṭnī, al-ʿIlal 1/212"])
         ],
         {shots:[
-          {src:S('x08-tirmidhi-hasan-gharib-makkah'),cap:'Darussalam Jāmiʿ al-Tirmidhī: al-Tirmidhī grades 3192 ḥasan gharīb; the note says the surah was revealed in Makkah before Hijra'},
-          {src:S('x28-tabari-zad-masir-makkan-consensus'),cap:'Ibn al-Jawzī, Zād al-Masīr 7/286: Makkan by consensus (and al-Ṭabarī 18/459 on the reading)'},
-          {src:S('x29-tirmidhi-meccan-ahadith'),cap:'Tirmidhī 3193–3194: the Makkan wager reports'},
-          {src:S('oi06-muharrar-reasons-reject-badr'),cap:'al-Muzaynī, al-Muḥarrar: why the Badr report cannot be the sabab al-nuzūl'},
-          {src:S('oi02-istiab-ibn-abbas-sahih'),cap:'al-Istīʿāb: the Ibn ʿAbbās report graded ṣaḥīḥ'}
+          {src:S('tirmidhi-darussalam-hasan-gharib'),cap:'Darussalam Jāmiʿ al-Tirmidhī: 3192 graded ḥasan gharīb; the note says the surah was revealed in Makkah before Hijra'},
+          {src:S('tabari-zad-masir-makkan'),cap:'al-Ṭabarī 18/459 and Ibn al-Jawzī, Zād al-Masīr 7/286: marked, the ghalabat reading does not fit, and the surah is Makkan by consensus'},
+          {src:S('tirmidhi-3194-niyar-wager'),cap:'Tirmidhī 3194 (Niyār b. Mukram): marked, the wager in Makkah, “biḍʿ” = three to nine years'},
+          {src:S('muharrar-five-reasons-reject-badr'),cap:'al-Muḥarrar fī Asbāb al-Nuzūl: the reasons the Badr report cannot be the sabab al-nuzūl (highlight in the original)'},
+              {src:S('muharrar-badr-report'),cap:'al-Muḥarrar fī Asbāb al-Nuzūl: marked, al-Tirmidhī’s Badr report, and “this chain is weak for two reasons”'},
+          {src:S('istiab-ibn-abbas-sahih'),cap:'al-Istīʿāb: the Ibn ʿAbbās report graded ṣaḥīḥ'}
         ]}),
       /* 2. ghalabat */
       N(cr(OI,RI,{server:'DR',channel:'muslim-general'}),
@@ -122,9 +127,9 @@ card('islam/proofs/d-ia-prophecies-1/t-roman-prophecy',{
         ["al-Ṭabarī, Jāmiʿ al-Bayān on 30:2 (and 18/459)","Tahdhīb al-Kamāl 6/73","al-Qurṭubī, al-Jāmiʿ li-Aḥkām al-Qurʾān on 30:2","al-Ḥākim, al-Mustadrak 2/410","Mawsūʿat al-Tafsīr al-Maʾthūr on 30:2"],
         [],
         {shots:[
-          {src:S('oi08-tabari-ghulibat-ijma'),cap:'al-Ṭabarī: after the Ibn ʿUmar report, “the correct reading, and no other is permitted, is ghulibat… by the consensus of the reciters”'},
-          {src:S('oi09-mawsua-tafsir-mathur-abu-darda'),cap:'Mawsūʿat al-Tafsīr al-Maʾthūr: the readings, incl. Abū al-Dardāʾ “people will come who recite ghalabat”'},
-          {src:S('oi03-ibn-abbas-ghulibat-ghalabat'),cap:'Ibn ʿAbbās: “ghulibat wa-ghalabat”, Persia beat them first, then Rome beat Persia'}
+          {src:S('tabari-ghulibat-ijma'),cap:'al-Ṭabarī: “the correct reading, and no other is permitted, is ghulibat… by consensus of the reciters” (highlight in the original)'},
+          {src:S('mawsua-tafsir-abu-darda-ghalabat-shadhdha'),cap:'Mawsūʿat al-Tafsīr al-Maʾthūr: marked, Abū al-Dardāʾ, “people will come who recite ghalabat”'},
+          {src:S('ibn-abbas-ghulibat-ghalabat'),cap:'Ibn ʿAbbās: “ghulibat wa-ghalabat”, Persia beat them first, then Rome beat Persia'}
         ],
         quotes:[{by:"Abū al-Dardāʾ",ar:"سيجيء أقوام يقرؤون: الم غَلَبَت الروم، وإنما هي غُلِبَت",en:"People will come who recite “Alif Lām Mīm, the Romans have defeated”, but it is “the Romans have been defeated”.",ref:"al-Ḥākim, al-Mustadrak 2/410"}]}),
       /* 3. bid' */
@@ -150,8 +155,8 @@ card('islam/proofs/d-ia-prophecies-1/t-roman-prophecy',{
           ["627–628","Nineveh; Khosrow II falls"],
           ["630","The True Cross is returned to Jerusalem"]]},
          shots:[
-          {src:S('x02-anthony-shoemaker-jerusalem-614'),cap:'Anthony & Shoemaker: Jerusalem fell in “not even a whole month, but a few days” (614)'},
-          {src:S('x03-bid-3-to-9-ibn-kathir'),cap:'Tafsīr Ibn Kathīr on 30:2–5: the wager and “biḍʿ is three to nine”'}]}),
+          {src:S('anthony-shoemaker-jerusalem-614'),cap:'Anthony & Shoemaker: Jerusalem fell in “not even a whole month, but a few days” (614)'},
+          {src:S('ibn-kathir-bid-wager'),cap:'Tafsīr Ibn Kathīr on 30:2–5: marked, the wager, “biḍʿ is less than ten”, and al-Tirmidhī’s “ḥasan gharīb”'}]}),
       /* 4. adna */
       N(cr(OI),
         "“Fī adnā al-arḍ” is vague. Apologists even say it means “the lowest land” and point to the Dead Sea, which no classical commentator said.",
@@ -191,7 +196,7 @@ card('islam/proofs/d-ia-prophecies-1/t-roman-prophecy',{
         ],
         ["Tommaso Tesei, “‘The Romans Will Win!’ Q 30:2–7 in Light of 7th c. Political Eschatology,” Der Islam 95/1 (2018)","C.E. Bosworth (tr.), The History of al-Ṭabarī, vol. V, footnote","Tübingen MA VI 165"],
         [],
-        {shots:[{src:S('x30-tesei-romans-will-win'),cap:'Tesei, “The Romans Will Win!” (Der Islam 2018), cited by the r/AcademicQuran post'}]}),
+        {shots:[{src:S('tesei-abstract'),cap:'Tesei, “The Romans Will Win!” (Der Islam 2018): marked, title and abstract'}]}),
       /* 7. related: Romans majority at the Hour (Averroes, carried over) */
       N(AVM,
         "Another “Roman” prophecy failed: “the Romans will be the most numerous people when the Hour comes” (Muslim 2898). But the Roman Empire fell long ago.",

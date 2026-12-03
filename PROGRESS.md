@@ -515,3 +515,8 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 - 21 screenshots `shots/rum-*.webp`. The X ones are cropped to the tweet column (no account sidebar).
 - Left out as weak: OpenIslam's "622 battle at the Dead Sea" (the 622 campaign was in Asia Minor/Armenia), the Saladin/abjad reading,
   "Christians faked the dates", and the Isrāʾ dating anchor. The "lowest land" reading is kept only as an honest side note.
+
+## 2026-12-03 · Rome prophecy card: full-res marked scans
+- Replaced the low-quality viewport crops in `topics/2026-12-03-rum-prophecy.js` with the original full-resolution scans (X images opened at full size, OpenIslam attachments), 26 in all.
+- Marked the key lines on each scan (yellow highlight + red frame, from OCR line boxes): Tuḥfa, al-Albānī, Ibn Ḥibbān, Tahdhīb, Aḥmad's ʿIlal, Ibn ʿAdī, al-Dhahabī, al-Dāraquṭnī, al-Būṣīrī, al-Muḥarrar, Ibn Ḥajar, Ibn al-Jawzī, Ibn Kathīr, al-Ṭabarī/Zād, Tirmidhī 3194, Tesei, Mawsūʿat al-Tafsīr. Scans that already had highlights are kept as they were, at full resolution.
+- Removed the old `shots/rum-x*` and `shots/rum-oi*` crops.
