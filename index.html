@@ -36,18 +36,36 @@ main{position:relative;z-index:2}
 .crumbs button:hover,.crumbs button:focus-visible{color:var(--paper)}
 .crumbs .sep{opacity:.4}
 .crumbs .cur{color:var(--accent)}
-.search{margin-left:auto;position:relative;width:min(340px,40vw)}
-#q{width:100%;background:rgba(18,18,22,.9);border:1px solid var(--line);border-radius:99px;padding:9px 16px;color:var(--paper);font:inherit;font-size:13px;letter-spacing:.02em;outline:none;transition:border-color .3s}
+.search{margin-left:auto;position:relative;width:min(360px,42vw)}
+#q{width:100%;background:rgba(18,18,22,.92);border:1px solid var(--line);border-radius:99px;padding:9px 38px 9px 16px;color:var(--paper);font:inherit;font-size:13px;letter-spacing:.02em;outline:none;transition:border-color .3s}
 #q:focus{border-color:var(--accent)}
-#results{position:absolute;right:0;top:calc(100% + 8px);width:min(520px,92vw);max-height:70vh;overflow:auto;background:#121216;border:1px solid var(--line);border-radius:8px;display:none;z-index:60;box-shadow:0 30px 80px -20px rgba(0,0,0,.8)}
+.q-kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:10px;padding:2px 6px;border:1px solid var(--line);border-radius:4px;color:var(--mute);pointer-events:none;opacity:.75}
+#results{position:absolute;right:0;top:calc(100% + 8px);width:min(600px,94vw);max-height:74vh;overflow:auto;background:#121216;border:1px solid var(--line);border-radius:10px;display:none;z-index:60;box-shadow:0 30px 80px -20px rgba(0,0,0,.88)}
 #results.on{display:block}
-#results button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--paper);padding:12px 16px;font:inherit;cursor:pointer}
-#results button:hover,#results button:focus-visible{background:var(--accent-soft);outline:none}
-#results b{display:block;font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.2}
-#results small{display:block;color:var(--mute);font-size:11px;margin-top:3px;letter-spacing:.04em}
-#results .none{padding:14px 16px;color:var(--mute);font-size:13px}
+.sr-bar{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px 12px;background:#16161c;border-bottom:1px solid var(--line)}
+.sr-tab{background:transparent;border:1px solid var(--line);border-radius:99px;color:var(--mute);font:inherit;font-size:11px;padding:4px 10px;cursor:pointer;transition:all .18s}
+.sr-tab:hover,.sr-tab.on{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.sr-meta{margin-left:auto;font-size:10.5px;color:var(--mute);letter-spacing:.06em}
+#results .sr-item{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--paper);padding:12px 16px;font:inherit;cursor:pointer}
+#results .sr-item:hover,#results .sr-item:focus-visible,#results .sr-item.sel{background:var(--accent-soft);outline:none}
+#results .sr-top{display:flex;align-items:baseline;gap:8px;justify-content:space-between}
+#results .sr-item b{display:block;font-family:var(--serif);font-weight:500;font-size:18px;line-height:1.22}
+#results .sr-tag{font-size:10px;text-transform:uppercase;letter-spacing:.12em;padding:2px 7px;border-radius:99px;border:1px solid var(--line);color:var(--accent);white-space:nowrap;flex-shrink:0}
+#results .sr-sub{display:block;color:var(--mute);font-size:11px;margin-top:3px;letter-spacing:.03em}
+#results .sr-snip{display:block;color:rgba(236,226,200,.76);font-size:12.5px;line-height:1.45;margin-top:5px}
+#results mark{background:rgba(212,168,75,.28);color:var(--paper);padding:0 2px;border-radius:2px}
+#results .sr-quick{padding:12px 14px}
+#results .sr-qhead{font-size:10.5px;text-transform:uppercase;letter-spacing:.16em;color:var(--mute);margin-bottom:8px}
+#results .sr-chips{display:flex;flex-wrap:wrap;gap:6px}
+#results .sr-chip{width:auto;display:inline-block;padding:5px 10px;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.03);color:var(--paper);font-size:12px;cursor:pointer}
+#results .sr-chip:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+#results .none{padding:16px;color:var(--mute);font-size:13px;line-height:1.5}
+.lang-tgl{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:99px;background:rgba(18,18,22,.9);padding:2px;cursor:pointer;flex-shrink:0;font:inherit}
+.lang-tgl span{font-size:11px;font-weight:600;letter-spacing:.1em;padding:5px 9px;border-radius:99px;color:var(--mute);transition:all .2s}
+.lang-tgl span.on{background:var(--accent);color:var(--ink)}
+.tr-banner{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.035);color:var(--accent);margin-bottom:14px}
 .credit a{color:var(--accent)}
-@media (max-width:760px){.search{width:auto;flex:1}.crumbs{display:none}}
+@media (max-width:760px){.search{width:auto;flex:1}.crumbs,.q-kbd{display:none}}
 
 /* views */
 .view{position:fixed;inset:0;overflow-y:auto;padding:110px clamp(16px,4vw,48px) 80px;visibility:hidden}
@@ -471,7 +489,8 @@ main{position:relative;z-index:2}
 <header class="bar">
   <button class="logo" id="logo" aria-label="Home"><b>برهان</b>Burhān</button>
   <nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>
-  <div class="search"><input id="q" type="search" placeholder="Search any objection…" autocomplete="off" aria-label="Search the library"><div id="results" role="listbox"></div></div>
+  <div class="search"><input id="q" type="search" placeholder="Search any objection, verse (5:73, Mk 13:32) or topic…" autocomplete="off" aria-label="Search the library"><span class="q-kbd">/</span><div id="results" role="listbox"></div></div>
+  <button id="lang-toggle" class="lang-tgl" type="button" aria-label="Switch language English / Deutsch" title="Toggle English / Deutsch"><span data-l="en" class="on">EN</span><span data-l="de">DE</span></button>
 </header>
 
 <main>
@@ -487,6 +506,8 @@ main{position:relative;z-index:2}
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="search-engine.js?v=1"></script>
+<script src="i18n.js?v=1"></script>
 <script>window.TOPICS=[];window.topic=(path,node)=>TOPICS.push({path,node});</script>
 <script>/* load topic files fresh every time */
 ['sections','burhan-lib','trinity-logic','christology-qua','received-authority','quran-preservation','bible-preservation','atheism','remaining','library','curated-lib','curated-creed','curated-quran','curated-hadith','curated-proofs','curated-law','curated-general','curated-christianity','curated-misc','curated-dr-hadith','curated-dr-quran','curated-dr-christianity','curated-av','curated-media','curated-dr-rest','curated-av1','curated-av2','curated-av3','curated-enrich','curated-remap','curated-organise','aisha','zaynab','safiyya','polygyny','forced-marriage','marriage-rest','war','qurayza','war-rest','slavery','women','apostasy','prophet','sects','proofs','creed-governance','creed-attributes','creed-rest','quran-block1','quran-block2','quran-block3','quran-block4','hadith-block1','hadith-block2','hadith-block3','hadith-block4','hadith-block5','hadith-block6','hadith-block7','hadith-block8','hadith-block9','quran-av1','quran-av2','quran-av3','quran-av4','quran-av5','quran-av6','quran-av7','quran-av8','quran-av9','christ-av1','islam-av1','islam-av2','islam-av3','enrich-islam1','enrich-other1','enrich-church1','enrich-christ-practice','enrich-christ-jesus-de','enrich-christ-jesus-dr','enrich-islam-proofs','enrich-christ-rest','islam-av4','islam-av5','christ-av2-child1','christ-av3-child2','christ-av5-contradictions','christ-av8-bible-science','christ-av4-prophet-bible','christ-av6-paul','christ-av7-corrects-slavery','christ-av10-endtimes-adulteress','christ-av11-misc','scans-batch1','pdf-enrichment1','scans-batch2','pdf-enrichment2','prophet-tribal-call','av1-media-islam','gospel-authorship-playbook','no-trinity-before-nicaea','visual-audit-1-misc','visual-audit-2-morality','visual-audit-3-creed','visual-audit-4-prophet-sects','visual-audit-5a-hadith','visual-audit-5b-hadith','visual-audit-6a-quran','visual-audit-6b-quran','av1-media-christ','ia-subthreads','dr-uncovered-islam','dr-uncovered-christ','dr-batch5-islam','dr-batch5-christ','block6-ia-av-scans','playbook-depth-upgrade','dr-batch8-quran','dr-batch8-dilemma','av2-wave1-islam','av2-wave1-christ','av2-wave2-christ','av2-wave3-mss','av2-wave3-patristic','av2-wave2a-islam','av2-wave2b-islam','trinity-modal','ot-trinity-angel-playbook','islamic-dilemma-playbook','jesus-slept-playbook','two-natures-playbook','gospel-divinity','shamoun-ot-trinity','otj-lib','otj-isaiah53','otj-messiah','otj-psalms','otj-covenant','otj-method','otj-isaiah53-oma','otj-mounts','2026-11-25-hahn-unter-dem-thron','2026-11-25-a3-block1','2026-11-25-a3-block2','2026-11-25-a3-block3','2026-11-25-a3-block4','2026-11-25-a3-block5','2026-11-25-a3-block6','2026-11-25-a3-block7','2026-11-25-a3-block8','2026-11-25-a3-block9','2026-11-25-a3-block10','2026-11-25-a3-block11','2026-11-25-a3-block12','2026-11-25-a3-block13','2026-11-25-a3-block14','2026-11-25-a3-block15','2026-11-25-a3-block16','2026-11-25-a3-nachtrag1','2026-11-25-a3-block17','2026-11-25-a3-block18','2026-11-25-a3-block19','2026-11-26-hadith-widersprueche','2026-11-26-salomo-ameise','2026-11-26-jawniyya-beruehrung','2026-11-26-neun-zeichen','2026-11-26-kreuzigung-argumente','2026-11-26-a3-block20','2026-11-26-a3-block21','2026-11-26-a4-block1','2026-11-26-a4-block2','2026-11-27-trinity-indexical','2026-11-27-trinity-experiential','2026-11-27-trinity-who-says-i','mark-13-32-hour-playbook','2026-11-28-quran-5-73-third-of-three','2026-11-28-allah-acts-in-time','2026-11-28-trinity-counting-god','sent-with-the-sword-playbook','2026-11-29-christianity-gap-fill','2026-11-30-proving-god-1','2026-11-30-proving-god-2','2026-11-30-proving-god-visuals','hijab-phd-masterclass-1','hijab-phd-masterclass-2','hijab-phd-masterclass-3a','hijab-phd-masterclass-3b','noel-aqeedah2-midterm-1','noel-aqeedah2-midterm-2','noel-aqeedah2-midterm-exam','noel-aqeedah2-final','noel-aqeedah2-lecture-notes','noel-aqeedah2-guided-course','noel-aqeedah2-vocab-and-written','2026-12-03-rum-prophecy','2026-12-03-slavery-coercion','2026-12-03-last-words-slaves','fully-god-fully-man-playbook','2026-12-03-ibn-abi-sarh-apostasie'].forEach(f=>document.write('<script src="topics/'+f+'.js?v='+Date.now()+'"><\/script>'));</script>
@@ -1123,6 +1144,7 @@ function openDrawer(i,btn){
     ${proofBodyHTML(m)}`;
   d.querySelectorAll('.shot-btn[data-src]').forEach(b=>b.onclick=()=>openLight(b));
   d.querySelectorAll('.th[data-src]').forEach(t=>t.onclick=()=>openLight(t));
+  if(window.BurhanI18n && window.BurhanI18n.getLang()==='de') window.BurhanI18n.translateContainer(d);
   drawerOpen=true; d.classList.add('on'); d.setAttribute('aria-hidden','false');
   d.querySelector('.dr-panel').scrollTop=0;
   if(RM){ d.querySelector('.dr-close').focus(); return; }
@@ -1141,21 +1163,71 @@ function closeDrawer(instant){
   gsap.timeline({onComplete:done}).to('.dr-panel',{xPercent:100,duration:.5,ease:'expo.in'}).to('.dr-scrim',{opacity:0,duration:.3},'-=.25');
 }
 
-/* search: every tile title/blurb and every "they say" line */
-const SEARCH=[];
-(function index(n,p){ for(const [k,c] of Object.entries(n.children||{})){ if(c.hidden) continue; const q=[...p,k];
-  const where=q.map((_,i)=>nodeAt(q.slice(0,i+1)).title).join(' › ');
-  SEARCH.push({path:q,title:c.title,sub:where,hay:(where+' '+(c.blurb||'')+' '+(c.k||'')).toLowerCase()});
-  if(isEx(c.article)) [...(c.article.cards||[]),...((c.article.visual&&c.article.visual.items)||[])].forEach(x=>SEARCH.push({path:q,title:x.h,sub:where,hay:(x.h+' '+[].concat(x.p||[]).join(' ').slice(0,300)+' '+where).toLowerCase()}));
-  if(c.article){ (function walk(t){ if(!t) return; const lbl=t.they||t.optLabel||(t.more&&t.more.h); if(lbl) SEARCH.push({path:q,title:t.they?'“'+t.they+'”':lbl,sub:where,hay:(lbl+' '+(t.we||'')+' '+where).toLowerCase()}); (t.next||[]).forEach(walk); })(treeOf(c.article)); }
-  index(c,q); } })({children:DATA},[]);
+/* upgraded offline search engine (search-engine.js): fuzzy, DE/EN/AR synonyms, verse/hadith boost, door filters, snippets & keyboard nav */
+const SEARCH_ENGINE = window.BurhanSearch ? window.BurhanSearch.buildIndex(DATA) : null;
 const qEl=$('#q'), rEl=$('#results');
-qEl.addEventListener('input',()=>{ const s=qEl.value.trim().toLowerCase(); if(s.length<2){rEl.classList.remove('on');return;}
-  const words=s.split(/\s+/); const hits=SEARCH.filter(x=>words.every(w=>x.hay.includes(w))).slice(0,40);
-  rEl.innerHTML=hits.length?hits.map((h,i)=>`<button data-i="${SEARCH.indexOf(h)}"><b>${esc(h.title)}</b><small>${esc(h.sub)}</small></button>`).join(''):'<div class="none">Nothing found yet.</div>';
+let srDoor='all', srHits=[], srSel=-1;
+const QUICK_SEARCHES = [
+  ['5:73','5:73'], ['Mark 13:32','Mk 13:32'], ['Islamic Dilemma','Islamic Dilemma'], ['ʿĀʾisha','Aisha'],
+  ['Sent with the sword (5115)','Ahmad 5115'], ['Isaiah 53','Jesaja 53'], ['Fully God & Man','Fully God and fully man'],
+  ['Proving God','Ibn Sina'], ['Aqeedah 2 Midterm','Aqeedah 2'], ['Vocab Test','Vokabeltest']
+];
+const DOOR_LABELS_EN = {all:'All', islam:'Islam', christianity:'Christianity', atheism:'Atheism', other:'Other', noel:"Noel's Studies"};
+const DOOR_LABELS_DE = {all:'Alle', islam:'Islam', christianity:'Christentum', atheism:'Atheismus', other:'Andere', noel:'Noels Studium'};
+function hlText(txt, words){
+  let h = esc(txt||'');
+  if(!words||!words.length) return h;
+  const safe = words.filter(w=>w.length>=3).slice(0,8).map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));
+  if(!safe.length) return h;
+  try{ return h.replace(new RegExp('('+safe.join('|')+')','gi'),'<mark>$1</mark>'); }catch(e){ return h; }
+}
+function renderSearch(){
+  const raw = qEl.value.trim();
+  const isDE = window.BurhanI18n && window.BurhanI18n.getLang()==='de';
+  const dLabels = isDE ? DOOR_LABELS_DE : DOOR_LABELS_EN;
+  const doorKeys = ['all', ...Object.keys(DATA)];
+  const tabsH = `<div class="sr-bar">${doorKeys.map(k=>`<button class="sr-tab${srDoor===k?' on':''}" data-door="${k}" type="button">${esc(dLabels[k]||DATA[k]?.title||k)}</button>`).join('')}<span class="sr-meta" id="sr-meta"></span></div>`;
+  if(raw.length < 2){
+    const qTitle = window.BurhanI18n ? window.BurhanI18n.t('quickTitle') : 'Quick searches';
+    rEl.innerHTML = tabsH + `<div class="sr-quick"><div class="sr-qhead">${esc(qTitle)}</div><div class="sr-chips">${QUICK_SEARCHES.map(([lbl,qv])=>`<button class="sr-chip" data-qv="${esc(qv)}" type="button">${esc(lbl)}</button>`).join('')}</div></div>`;
+    srHits = []; srSel = -1;
+    rEl.classList.add('on');
+    return;
+  }
+  const t0 = performance.now();
+  srHits = SEARCH_ENGINE ? SEARCH_ENGINE.search(raw, { door: srDoor, limit: 24 }) : [];
+  const ms = Math.max(1, Math.round(performance.now() - t0));
+  srSel = srHits.length ? 0 : -1;
+  const noHits = window.BurhanI18n ? window.BurhanI18n.t('noHits') : 'No matches found.';
+  const listH = srHits.length ? srHits.map((h,i)=>`<button class="sr-item${i===0?' sel':''}" data-hi="${i}" type="button"><div class="sr-top"><b>${hlText(h.title, h.hlWords)}</b><span class="sr-tag">${esc(dLabels[h.door]||h.door)}</span></div><span class="sr-sub">${esc(h.sub)}</span>${h.snippet?`<span class="sr-snip">${hlText(h.snippet, h.hlWords)}</span>`:''}</button>`).join('') : `<div class="none">${esc(noHits)}</div>`;
+  rEl.innerHTML = tabsH + listH;
+  const meta = rEl.querySelector('#sr-meta');
+  if(meta) meta.textContent = `${srHits.length} ${isDE?'Treffer':'hits'} · ${ms}ms`;
   rEl.classList.add('on');
-  rEl.querySelectorAll('button').forEach(b=>b.onclick=()=>{ rEl.classList.remove('on'); qEl.value=''; qEl.blur(); go(SEARCH[+b.dataset.i].path); }); });
-qEl.addEventListener('keydown',e=>{ if(e.key==='Enter'){ const b=rEl.querySelector('button'); if(b) b.click(); } if(e.key==='Escape'){ rEl.classList.remove('on'); qEl.blur(); e.stopPropagation(); } });
+}
+qEl.addEventListener('input', renderSearch);
+qEl.addEventListener('focus', renderSearch);
+rEl.addEventListener('click', e=>{
+  const tab = e.target.closest('.sr-tab');
+  if(tab){ srDoor = tab.dataset.door; renderSearch(); qEl.focus(); return; }
+  const chip = e.target.closest('.sr-chip');
+  if(chip){ qEl.value = chip.dataset.qv; renderSearch(); qEl.focus(); return; }
+  const it = e.target.closest('.sr-item');
+  if(it){
+    const hit = srHits[+it.dataset.hi];
+    if(hit){ rEl.classList.remove('on'); qEl.value=''; qEl.blur(); go(hit.path); }
+  }
+});
+qEl.addEventListener('keydown', e=>{
+  if(e.key==='ArrowDown' && srHits.length){ e.preventDefault(); srSel=(srSel+1)%srHits.length; rEl.querySelectorAll('.sr-item').forEach((b,i)=>b.classList.toggle('sel',i===srSel)); const a=rEl.querySelector('.sr-item.sel'); if(a) a.scrollIntoView({block:'nearest'}); return; }
+  if(e.key==='ArrowUp' && srHits.length){ e.preventDefault(); srSel=(srSel-1+srHits.length)%srHits.length; rEl.querySelectorAll('.sr-item').forEach((b,i)=>b.classList.toggle('sel',i===srSel)); const a=rEl.querySelector('.sr-item.sel'); if(a) a.scrollIntoView({block:'nearest'}); return; }
+  if(e.key==='Enter'){ const idx=srSel>=0?srSel:0; const hit=srHits[idx]; if(hit){ e.preventDefault(); rEl.classList.remove('on'); qEl.value=''; qEl.blur(); go(hit.path); } }
+  if(e.key==='Escape'){ rEl.classList.remove('on'); qEl.blur(); e.stopPropagation(); }
+});
+addEventListener('keydown', e=>{
+  if((e.metaKey||e.ctrlKey) && e.key.toLowerCase()==='k'){ e.preventDefault(); qEl.focus(); qEl.select(); return; }
+  if(e.key==='/' && !/INPUT|TEXTAREA|SELECT/.test((document.activeElement||{}).tagName||'')){ e.preventDefault(); qEl.focus(); }
+});
 document.addEventListener('click',e=>{
   if(!e.target.closest('.search')) rEl.classList.remove('on');
   const qOpt=e.target.closest('.vq-opt');
@@ -1301,6 +1373,7 @@ function bind(v){
   const b=v.querySelector('.back'); if(b) b.onclick=()=>go(path.slice(0,-1));
   if(v.id==='article') bindFlow(v);
   v.querySelectorAll('.card,.door').forEach(tilt);
+  if(window.BurhanI18n && window.BurhanI18n.getLang()==='de') window.BurhanI18n.translateContainer(v);
 }
 
 function enter(v){
@@ -1354,6 +1427,11 @@ function tilt(el){
 /* doors */
 $('#doors').innerHTML = Object.entries(DATA).map(([k,d])=>`<button class="door" data-k="${k}" style="--c:${d.color}">
   <span class="n">${d.n}</span><span class="ar">→</span><div><h3>${d.title}</h3><p>${d.blurb}</p></div></button>`).join('');
+if(window.BurhanI18n){
+  window.BurhanI18n.applyStaticChrome();
+  const lt=$('#lang-toggle');
+  if(lt) lt.onclick=()=>window.BurhanI18n.setLang(window.BurhanI18n.getLang()==='de'?'en':'de');
+}
 document.querySelectorAll('.door').forEach(d=>{
   d.onclick=()=>go([d.dataset.k],d);
   d.addEventListener('pointerenter',()=>window.GL&&GL.hover(DATA[d.dataset.k].hue));
