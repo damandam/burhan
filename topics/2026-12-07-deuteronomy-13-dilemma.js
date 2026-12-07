@@ -218,6 +218,22 @@ const b16=N(cr(ARG),
   ],
   ["John 5:18; 8:58–59; 10:30–33; 19:7; Mark 14:61–64"]);
 
+const b17=N(cr(ARG),
+  "The New Testament writers saw it afterwards. Only after the resurrection did the disciples understand who Jesus was and write it down (John 2:22; 12:16; Luke 24:45). You can't blame the Jews for missing it, and you can't use it against Jesus: the full picture came later.",
+  "Deuteronomy 13 is judged before, not after. Israel has to decide at the moment the call is made, with what the fathers knew: “thou shalt not consent unto him, nor hearken unto him” (13:8). Understanding that comes later, through a resurrection and a new reading of scripture, is exactly the kind of after-the-fact sign 13:3 says doesn’t count. And if the writers only put the claim in afterwards, Jesus didn’t make it, which is our horn.",
+  "The test is applied before, not after",
+  [
+    "When the test applies: Deut 13:2 judges the prophet by what “he spake unto thee, saying”: the words as they are said. 13:8 tells the hearer how to react on the spot: “Neither shalt thou consent unto him, nor hearken unto him.” No waiting for a later sign or a later interpretation.",
+    "Why: “the LORD your God proveth you, to know whether ye love the LORD your God” (13:3). The test is about the hearers’ loyalty in the moment. A test you can only pass with hindsight can’t be passed at all.",
+    "By the Gospels’ own account, even the disciples didn’t understand it then: “These things understood not his disciples at the first: but when Jesus was glorified, then remembered they” (John 12:16); “For as yet they knew not the scripture” (John 20:9); “they understood not that saying” (Mark 9:32). Their eyes had to be opened later: “Then opened he their understanding, that they might understand the scriptures” (Luke 24:45).",
+    "So the Christian concedes premise 5: at the time, the claim wasn’t knowable from what the fathers knew. Not even the inner circle saw it in the scriptures. That is exactly the case Deut 13:6 describes, a God “which thou hast not known, thou, nor thy fathers”.",
+    "Fork 1, “the writers put it in later”: then the historical Jesus didn’t claim to be God in John 10, and the Jews weren’t stoning a divine claim. That is the Muslim horn, and it costs the Christian John 10 as a proof-text.",
+    "Fork 2, “he did say it, but it was only understood afterwards”: then at the time, Israel heard a man claim to be what their fathers never knew, and Deuteronomy 13 told them, then and there, not to follow him. Later understanding can’t go back and change what the Torah required on the day.",
+    "Mishnah Sanhedrin 7:10 points the same way: the mesit is judged on what he said to the person he enticed, and that person answers on the spot: “How can we leave our God in Heaven…?” What the enticer says gets checked against the God already known, not against a later reading.",
+    "Closer: “Deuteronomy 13 is a test for the day the call is made. If you only understood it after the resurrection, you’ve admitted it wasn’t what the fathers knew, so the Torah said: don’t follow.”"
+  ],
+  ["Deut 13:2–3, 6, 8 (Hebrew 13:3–4, 7, 9)","John 2:22; 12:16; 20:9; Mark 9:32; Luke 24:45","Mishnah Sanhedrin 7:10"]);
+
 /* ---------- the card ---------- */
 const root=N(cr(ARG,CE,SAN,LIG),
   "Jesus claimed to be God. In John 10:30 he says “I and my Father are one”, the Jews take up stones “because that thou, being a man, makest thyself God” (10:33), and they understood him correctly. His miracles and resurrection prove the claim was true.",
@@ -231,13 +247,13 @@ const root=N(cr(ARG,CE,SAN,LIG),
     "05 · Then tap the escape they try below. Each one either begs the question (“but it was the same God”) or slides into our horn (“he didn’t really claim to be God”)."
   ],
   ["Deuteronomy 13:1–11 (KJV; Hebrew 13:2–12)","Deut 4:12, 15, 35; 6:4; 32:17; Num 23:19; Hosea 11:9; Isa 44:6; 45:5; Mal 2:10","John 5:18; 8:58–59; 10:30–36; 19:7; Mark 14:61–64","Catholic Encyclopedia (1917), “The Blessed Trinity”","Babylonian Talmud, Sanhedrin 43a; Mishnah Sanhedrin 7:4, 7:10","Ligonier / Tabletalk, “Charges of Blasphemy Refuted” (2018)"],
-  [b1,b2,b3,b4,b5,b6,b7,b8,b9,b10,b11,b12,b13,b14,b15,b16],
+  [b1,b2,b3,b4,b5,b6,b7,b8,b9,b10,b11,b12,b13,b14,b15,b16,b17],
   {
     facts:[
       ['The trap','The Torah test is “a god you and your fathers did not know”, even with real miracles (Deut 13:2–3, 6)'],
       ['The vice','Divine claim + Jews understood it ⇒ Deut 13 commanded stoning ⇒ the Jews were justified'],
       ['The exit','The only Jesus who passes Deut 13 is the one who never claimed to be God (Mark 12:29; John 17:3)'],
-      ['Escapes covered','Same YHWH · plural God · led to the Father · blindness · resurrection · progressive revelation · due process · truth-defence · Deut 18 · Muhammad · Psalm 82 · Acts 2:23 · divine identity · Jewish believers · wrong law · only John']
+      ['Escapes covered','Same YHWH · plural God · led to the Father · blindness · resurrection · progressive revelation · due process · truth-defence · Deut 18 · Muhammad · Psalm 82 · Acts 2:23 · divine identity · Jewish believers · wrong law · only John · understood only afterwards']
     ],
     visuals:[
       {kind:'syllogism',premises:[
@@ -286,7 +302,7 @@ const root=N(cr(ARG,CE,SAN,LIG),
       {by:'Deuteronomy 13:3 (KJV)',en:'Thou shalt not hearken unto the words of that prophet, or that dreamer of dreams: for the LORD your God proveth you.',ref:'Deut 13:1–3 (Hebrew 13:2–4)'}
     ]
   });
-root.forkTitle='Now watch where they run · 16 escape routes';
+root.forkTitle='Now watch where they run · 17 escape routes';
 root.forkSub='After the six yeses, every Christian reply is one of these. Tap the one they use.';
 
 card('christianity/jesus/proof-texts/deuteronomy-13-dilemma',{
