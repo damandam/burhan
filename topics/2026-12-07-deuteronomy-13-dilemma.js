@@ -14,6 +14,7 @@ const LIG={name:'Ligonier / Tabletalk, “Charges of Blasphemy Refuted” (2018)
 const STR={name:'Tim Barnett (STR), “A Response to Alex O’Connor on Jesus’ Deity”',url:'https://www.str.org/w/a-response-to-alex-o-connor-on-jesus-deity'};
 const KES={name:'Jonathan William, Kesher journal, “The Resurrection of Jesus: Another Jewish Perspective”',url:'https://www.kesherjournal.com/article/the-resurrection-of-jesus-another-jewish-perspective/'};
 const MM={name:'Maimonides, Mishneh Torah (uncensored, Mechon Mamre)',url:'https://mechon-mamre.org/i/e511.htm'};
+const RAB={name:'Sefaria: Sifrei Devarim 84, 87; Rashi and Ramban on Deut 13; b. Sanhedrin 90a; Rambam, Yesodei ha-Torah 1:8, 8:3',url:'https://www.sefaria.org/Rashi_on_Deuteronomy.13.7'};
 const MSH={name:'Mishnah Sanhedrin 7:4, 7:10 (Sefaria)',url:'https://www.sefaria.org/Mishnah_Sanhedrin.7.10'};
 
 /* ---------- escape routes ---------- */
@@ -26,9 +27,10 @@ const b1=N(cr(ARG),
     "Not only foreign gods: 13:7 says “nigh unto thee, or far off”, and Deut 32:17 condemns “new gods that came newly up, whom your fathers feared not”.",
     "What the fathers knew: a God of whom they “saw no manner of similitude” (Deut 4:15), who “is not a man” (Num 23:19; Hosea 11:9), beside whom “there is none else” (Deut 4:35; Isa 45:5).",
     "A man asking to be honoured “even as they honour the Father” (John 5:23) is, by that measure, a God the fathers did not know.",
+    "The rabbis already closed this door. Ramban (Nachmanides, 13th c.) on Deut 13:2, following the Talmud (Sanhedrin 90a): the prophet in this chapter “prophesies in the name of the LORD”. He says “the Honoured Name sent me, that you serve Peor, because he was His partner in creation.” So a man who claims to come from YHWH and adds a partner to Him is exactly the case Deuteronomy 13 is about. “He preached the same YHWH” is not a defence; it is the scenario.",
     "Closer: “Every enticer says his god is the true one. Deuteronomy 13 tells Israel how to check, and the check is what the fathers knew.”"
   ],
-  ["Deut 13:6–7; 32:17; 4:15, 35; Num 23:19; Hosea 11:9; John 5:23"]);
+  ["Deut 13:6–7; 32:17; 4:15, 35; Num 23:19; Hosea 11:9; John 5:23","Ramban on Deuteronomy 13:2; b. Sanhedrin 90a"]);
 
 const b2=N(cr(ARG,CE),
   "But Israel did know a plural God: Genesis 1:26, the Angel of the LORD, the Memra, Wisdom, the Son of Man in Daniel 7, the “Two Powers in Heaven”.",
@@ -78,12 +80,13 @@ const b5=N(cr(ARG,KES),
   [
     "Deut 13:1–3: a sign that truly comes to pass does not validate a prophet who brings an unknown god; God is testing whether you love Him.",
     "Jesus himself warns that false christs will show “great signs and wonders” (Matt 24:24).",
+    "The Talmud says the same: a proven prophet may even be obeyed in a temporary suspension of a commandment, except on worship of another god: “even if he stops the sun for you in the middle of the sky, do not heed him” (b. Sanhedrin 90a, R. Abbahu in the name of R. Yoḥanan). R. Yose the Galilean: Scripture even pictures such a man given power over the sun, moon and stars, and still says “do not listen” (Sifrei Devarim 84).",
     "Acts 10:41: “Not to all the people, but unto witnesses chosen before of God.” The Sanhedrin never saw the risen Jesus.",
     "Maimonides makes the same point from the Torah: Israel did not believe Moses because of wonders, since wonders can be done by magic, and a wonder-worker who contradicts Moses is not heard (Mishneh Torah, Yesodei ha-Torah 8:1–3; 9:1).",
     "The order is backwards: Deuteronomy 13 says you must judge the message first, and only then can a sign count.",
     "Closer: “Deuteronomy 13 was written for the one case where the sign is real. That is why it says: don’t listen.”"
   ],
-  ["Deut 13:1–3; Matt 24:24; Acts 10:41","Maimonides, Mishneh Torah, Yesodei ha-Torah 8:1–3; 9:1","Jonathan William, Kesher (Messianic Jewish journal)"]);
+  ["Deut 13:1–3; Matt 24:24; Acts 10:41","b. Sanhedrin 90a; Sifrei Devarim 84","Maimonides, Mishneh Torah, Yesodei ha-Torah 8:1–3; 9:1","Jonathan William, Kesher (Messianic Jewish journal)"]);
 
 const b6=N(cr(ARG),
   "Progressive revelation. God revealed more over time: Abraham didn’t have the full picture either.",
@@ -226,7 +229,7 @@ const b17=N(cr(ARG),
     "When the test applies: Deut 13:2 judges the prophet by what “he spake unto thee, saying”: the words as they are said. 13:8 tells the hearer how to react on the spot: “Neither shalt thou consent unto him, nor hearken unto him.” No waiting for a later sign or a later interpretation.",
     "Why: “the LORD your God proveth you, to know whether ye love the LORD your God” (13:3). The test is about the hearers’ loyalty in the moment. A test you can only pass with hindsight can’t be passed at all.",
     "By the Gospels’ own account, even the disciples didn’t understand it then: “These things understood not his disciples at the first: but when Jesus was glorified, then remembered they” (John 12:16); “For as yet they knew not the scripture” (John 20:9); “they understood not that saying” (Mark 9:32). Their eyes had to be opened later: “Then opened he their understanding, that they might understand the scriptures” (Luke 24:45).",
-    "So the Christian concedes premise 5: at the time, the claim wasn’t knowable from what the fathers knew. Not even the inner circle saw it in the scriptures. That is exactly the case Deut 13:6 describes, a God “which thou hast not known, thou, nor thy fathers”.",
+    "So the Christian concedes premise 6 (the fathers never knew God as a man): at the time, the claim wasn’t knowable from what the fathers knew. Not even the inner circle saw it in the scriptures. That is exactly the case Deut 13:6 describes, a God “which thou hast not known, thou, nor thy fathers”.",
     "Fork 1, “the writers put it in later”: then the historical Jesus didn’t claim to be God in John 10, and the Jews weren’t stoning a divine claim. That is the Muslim horn, and it costs the Christian John 10 as a proof-text.",
     "Fork 2, “he did say it, but it was only understood afterwards”: then at the time, Israel heard a man claim to be what their fathers never knew, and Deuteronomy 13 told them, then and there, not to follow him. Later understanding can’t go back and change what the Torah required on the day.",
     "Mishnah Sanhedrin 7:10 points the same way: the mesit is judged on what he said to the person he enticed, and that person answers on the spot: “How can we leave our God in Heaven…?” What the enticer says gets checked against the God already known, not against a later reading.",
@@ -234,54 +237,76 @@ const b17=N(cr(ARG),
   ],
   ["Deut 13:2–3, 6, 8 (Hebrew 13:3–4, 7, 9)","John 2:22; 12:16; 20:9; Mark 9:32; Luke 24:45","Mishnah Sanhedrin 7:10"]);
 
-/* ---------- the card ---------- */
-const root=N(cr(ARG,CE,SAN,LIG),
-  "Jesus claimed to be God. In John 10:30 he says “I and my Father are one”, the Jews take up stones “because that thou, being a man, makest thyself God” (10:33), and they understood him correctly. His miracles and resurrection prove the claim was true.",
-  "Then the Torah puts you in a vice. Deuteronomy 13 commands Israel to put to death anyone, even a miracle-worker, who calls them to serve a god “which thou hast not known, thou, nor thy fathers”. The fathers knew one God, with no form, who is not a man. So if Jesus claimed to be God and the Jews understood him, God’s own law commanded them to stone him, and they were justified. If they were not justified, Jesus never made that claim. Get six yeses first, then ask which one they are taking back.",
-  "Step 0 · The 6-Premise Yes-Ladder (lock every escape before you mention stoning)",
+const b0=N(cr(ARG,RAB),
+  "That’s just your Muslim spin on Deuteronomy 13. The Jews never read it like that: it’s about Baal-worshippers, and real miracles would settle it.",
+  "No, this is how the rabbis themselves read their Torah. The Sifrei, the Talmud, Rashi, Ramban, Maimonides and Sforno all say the same three things: real miracles don’t count, the measure is what the fathers handed down, and the prophet in Deuteronomy 13 may well speak in the name of the LORD.",
+  "What the rabbis say about Deuteronomy 13",
   [
-    "01 · Why the ladder first: open with “the Jews were right to stone Jesus” and you lose the room. Ask six plain questions instead, each from the Bible the Christian already holds, and get a yes to each before showing the conclusion.",
-    "02 · The key phrase: Deuteronomy 13 doesn’t say “foreign gods”. It says gods “which thou hast not known, thou, nor thy fathers” (13:6). The test is applied by the hearers, with what their fathers knew. That is what turns “but he really was God” into a non-answer.",
-    "03 · The key admission: the Christian wants to say yes to premise 4 (Jesus claimed deity in John 10 and the Jews understood him). Let them say it. Ligonier, for one, says the Jews recognised exactly what he taught about himself.",
+    "Miracles don’t count, even huge ones: Sifrei Devarim 84, R. Yose the Galilean on 13:3: see how far Scripture goes: even if such a man were given power over the sun, the moon and the stars, do not listen to him. Why? “For the LORD your God is testing you.” (R. Akiva disagrees about whether God would grant such power, and reads the verse as a true prophet who turned false, like Hananiah. On both views the sign doesn’t save him.)",
+    "The Talmud: b. Sanhedrin 90a (R. Abbahu in the name of R. Yoḥanan): on every commandment you may listen to a proven prophet who says “break it this once”, except on worship of another god: “even if he stops the sun for you in the middle of the sky, do not heed him.”",
+    "Rashi on 13:2 (from the Sifrei): even if the sign or wonder comes true, you shall not listen. And if you ask why God gives him the power to do a sign at all, the verse answers: “for the LORD your God is testing you.”",
+    "The fathers are the measure: Rashi on 13:7 (from Sifrei Devarim 87), on “which you have not known, you nor your fathers”: “This is a great disgrace for you: even the nations do not abandon what their fathers handed down to them, and this one tells you: abandon what your fathers handed down to you!” The test is the inherited knowledge of God, word for word what this card argues.",
+    "Same with “new gods”: Rashi on 32:17 (“new gods that came newly up, whom your fathers feared not”): gods so new that even the nations weren’t used to them.",
+    "He can speak in YHWH’s name: Ramban on 13:2, following Sanhedrin 90a: this prophet “prophesies in the name of the LORD” and says the Honoured Name sent him to have them serve another, “because he was His partner in creation”. The reason the Torah gives (13:5, “who brought you out of Egypt”): from the Exodus and Sinai, “face to face”, Israel knows there is no god besides Him and that He gives His glory to no other.",
+    "God has no body: Maimonides, Yesodei ha-Torah 1:8: it is explicit in the Torah and the Prophets that God is not a body, “for you saw no form” (Deut 4:15), and “to whom will you liken Me?” (Isa 40:25). So a God who is a man is, by the fathers’ standard, not the God they knew.",
+    "Sinai outranks any sign: Maimonides, Yesodei ha-Torah 8:3: if a prophet does great signs and wonders to contradict the prophecy of Moses, we do not listen; Moses’ prophecy rests on what we saw with our eyes and heard with our ears at Sinai, like witnesses who tell a man the opposite of what he saw himself.",
+    "Don’t even weigh it: Sforno on 13:4: don’t even turn to his words to see whether part of them has substance; the sign is trickery or sorcery, not prophecy.",
+    "And the rabbis applied it to Jesus: b. Sanhedrin 43a files “Yeshu” as a mesit under Deut 13:9, and Maimonides’ uncensored Hilkhot Melakhim 11 says he led much of the world to serve a god other than the LORD (see “Wrong law” below).",
+    "Honest note: these sources run from the 2nd century (Sifrei, Mishnah) to the 15th (Sforno). They show how Judaism reads its own Torah. They are not court records of Jesus’ trial."
+  ],
+  ["Sifrei Devarim 84, 87","b. Sanhedrin 90a","Rashi on Deuteronomy 13:2, 13:7 (Heb.), 32:17","Ramban on Deuteronomy 13:2","Maimonides, Mishneh Torah, Yesodei ha-Torah 1:8; 8:3","Sforno on Deuteronomy 13:4 (Heb.)"]);
+
+/* ---------- the card ---------- */
+const root=N(cr(ARG,CE,SAN,LIG,RAB),
+  "Jesus claimed to be God. In John 10:30 he says “I and my Father are one”, the Jews take up stones “because that thou, being a man, makest thyself God” (10:33), and they understood him correctly. His miracles and resurrection prove the claim was true.",
+  "Then the Torah puts you in a vice. Deuteronomy 13 commands Israel to put to death anyone, even a miracle-worker, who calls them to serve a god “which thou hast not known, thou, nor thy fathers”. The fathers knew one God, with no form, who is not a man. So if Jesus claimed to be God and the Jews understood him, God’s own law commanded them to stone him, and they were justified. If they were not justified, Jesus never made that claim. Start with what the Christian loves to affirm, get seven yeses, then ask which one they are taking back.",
+  "Step 0 · The 7-Premise Yes-Ladder (start with “Is Jesus God?”, end at Deuteronomy 13)",
+  [
+    "01 · Why this order: begin with the questions the Christian is eager to say yes to: Jesus is God (P1), he claimed it (P2), the Jews understood him (P3), the Torah can’t be broken (P4). By the time Deuteronomy 13 appears (P5), they have already committed to everything that makes it bite.",
+    "02 · The hinge is in the same chapter: in John 10:35, while the stones are in their hands, Jesus himself says “the scripture cannot be broken”. So the Christian can’t wave Deuteronomy 13 away without contradicting the very passage they are using.",
+    "03 · The key phrase: Deuteronomy 13 doesn’t say “foreign gods”. It says gods “which thou hast not known, thou, nor thy fathers” (13:6). Rashi (from the Sifrei) reads it exactly so: abandoning what your fathers handed down. Ramban adds that this prophet may even speak in the LORD’s name. That turns “but he really was God” into a non-answer.",
     "04 · Keep it fair: never say “Christians believe God commanded the murder of God”. Say “your premises lead there”. The first horn is the Christian’s problem, not our view: the Qurʾān says they did not kill him (4:157). Our position is the second horn: Jesus called to the God of the fathers and made no such claim.",
-    "05 · Then tap the escape they try below. Each one either begs the question (“but it was the same God”) or slides into our horn (“he didn’t really claim to be God”)."
+    "05 · Then tap the escape they try below. Each one either begs the question (“but it was the same God”) or slides into our horn (“he didn’t really claim to be God”). The first branch collects what the rabbis say about Deuteronomy 13."
   ],
   ["Deuteronomy 13:1–11 (KJV; Hebrew 13:2–12)","Deut 4:12, 15, 35; 6:4; 32:17; Num 23:19; Hosea 11:9; Isa 44:6; 45:5; Mal 2:10","John 5:18; 8:58–59; 10:30–36; 19:7; Mark 14:61–64","Catholic Encyclopedia (1917), “The Blessed Trinity”","Babylonian Talmud, Sanhedrin 43a; Mishnah Sanhedrin 7:4, 7:10","Ligonier / Tabletalk, “Charges of Blasphemy Refuted” (2018)"],
-  [b1,b2,b3,b4,b5,b6,b7,b8,b9,b10,b11,b12,b13,b14,b15,b16,b17],
+  [b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,b10,b11,b12,b13,b14,b15,b16,b17],
   {
     facts:[
       ['The trap','The Torah test is “a god you and your fathers did not know”, even with real miracles (Deut 13:2–3, 6)'],
       ['The vice','Divine claim + Jews understood it ⇒ Deut 13 commanded stoning ⇒ the Jews were justified'],
       ['The exit','The only Jesus who passes Deut 13 is the one who never claimed to be God (Mark 12:29; John 17:3)'],
-      ['Escapes covered','Same YHWH · plural God · led to the Father · blindness · resurrection · progressive revelation · due process · truth-defence · Deut 18 · Muhammad · Psalm 82 · Acts 2:23 · divine identity · Jewish believers · wrong law · only John · understood only afterwards']
+      ['Escapes covered','“Muslim spin” (the rabbis) · Same YHWH · plural God · led to the Father · blindness · resurrection · progressive revelation · due process · truth-defence · Deut 18 · Muhammad · Psalm 82 · Acts 2:23 · divine identity · Jewish believers · wrong law · only John · understood only afterwards']
     ],
     visuals:[
       {kind:'syllogism',premises:[
-        {tag:'P1',h:'God gave Israel a test for false prophets, and it works even when the miracle is real.',
-          sub:'Ask: “If a prophet does a real miracle, does that alone prove he is from God?” (Deut 13:1–3: “the sign or the wonder come to pass… thou shalt not hearken… the LORD your God proveth you.”)',
-          denyLabel:'If they say “that’s for pagan prophets”',deny:'It says “a prophet among you”, and even “thy brother… thy son… thy friend” (13:1, 6). It is aimed at insiders.'},
-        {tag:'P2',h:'The test is about which God he brings: a god “which thou hast not known, thou, nor thy fathers”.',
-          sub:'Ask: “So the measure is what Israel and their fathers already knew of God, right?” (Deut 13:6; 32:17 “new gods… whom your fathers feared not”.)',
-          denyLabel:'If they say “it means foreign gods only”',deny:'13:7 says “nigh unto thee, or far off”; 32:17 condemns new gods. The measure is the fathers’ knowledge.'},
-        {tag:'P3',h:'What the fathers knew: one God, with no form, who is not a man, with none beside him.',
-          sub:'Ask: “Did Israel at Sinai see a form? Is God a man?” (Deut 4:15; 6:4; Num 23:19; Hosea 11:9; Isa 45:5.)',
-          denyLabel:'If they say “there were hints of the Trinity”',deny:'Even the Catholic Encyclopedia calls it “the sounder view” that the Old Covenant gave “no distinct intimation” of it. Hints no one recognised are not what the fathers “knew”.'},
-        {tag:'P4',h:'In John 10 Jesus claimed to be God, and the Jews understood him correctly: “thou, being a man, makest thyself God”.',
-          sub:'Ask: “Did the Jews get him right in John 10:33?” Most Christians say yes, gladly (also John 5:18; 8:58–59; 19:7).',
-          denyLabel:'If they deny P4',deny:'Then Jesus made no divine claim there. That is the Muslim position, and the rest of the ladder doesn’t matter.'},
-        {tag:'P5',h:'So, from where the Jews stood, a man was asking to be honoured as God: a God their fathers never knew as a man.',
-          sub:'Ask: “Had Moses or David ever been told God would be a man to be worshipped?” (John 5:23; 9:38.)',
-          denyLabel:'If they say “but he really was God”',deny:'Deuteronomy 13 is applied by the hearers, with what their fathers knew. “Mine is the real one” is what every enticer says.'},
-        {tag:'P6',h:'And Deuteronomy 13 says such a person, even with true signs, is not to be followed but put to death.',
-          sub:'Deut 13:5, 8–10. The Jews said it themselves: “by our law he ought to die, because he made himself the Son of God” (John 19:7).',
-          denyLabel:'If they say “there was no lawful trial”',deny:'The question is liability, not procedure: under the Torah, did the charge deserve death?'},
-        {tag:'∴',con:true,h:'Either the Jews were right to stone him (God’s own Torah condemns your Jesus), or Jesus never claimed to be God (the Muslim Jesus).',
-          sub:'Now ask calmly: “Which of the six did you just agree to are you taking back?”'}
+        {tag:'P1',h:'Jesus is God: fully divine, the second person of the Trinity.',
+          sub:'Ask: “Do you believe Jesus is God?” Let them say it with conviction. (Nicene Creed: “true God from true God”.)',
+          denyLabel:'If they deny P1',deny:'Then we agree: Jesus is not God. The conversation is over in our favour.'},
+        {tag:'P2',h:'Jesus himself claimed it, for example in John 10:30: “I and my Father are one.”',
+          sub:'Ask: “Did Jesus actually claim to be God? Where?” They will usually bring John 10:30 or John 8:58 themselves.',
+          denyLabel:'If they deny P2',deny:'Then Jesus never claimed to be God. That is the Muslim position.'},
+        {tag:'P3',h:'The Jews understood him correctly: “because that thou, being a man, makest thyself God” (John 10:33).',
+          sub:'Ask: “When they picked up stones, had they understood him right?” Most Christians say yes (Ligonier: they recognised exactly what he taught about himself).',
+          denyLabel:'If they deny P3',deny:'Then the Jews misheard and Jesus made no divine claim in John 10: our horn again.'},
+        {tag:'P4',h:'The Torah is God’s word, and Jesus said it “cannot be broken”, in this very scene (John 10:35).',
+          sub:'Ask: “Is the Law of Moses from God? Did Jesus come to destroy it?” (John 10:35; Matt 5:17–18: “one jot or one tittle shall in no wise pass from the law”.)',
+          denyLabel:'If they deny P4',deny:'Then they contradict Jesus in the same breath as his divine claim (John 10:35).'},
+        {tag:'P5',h:'In that Torah God gave a test: a miracle-worker who calls you to a god “which thou hast not known, thou, nor thy fathers” must not be followed but put to death.',
+          sub:'Read Deut 13:1–3, 6–10 together. Rashi: even if the sign comes true, do not listen; God is testing you (from the Sifrei).',
+          denyLabel:'If they say “that’s about foreign gods like Baal”',deny:'Ramban (on 13:2, from Sanhedrin 90a): this prophet speaks in the name of the LORD and adds a partner to Him. And the measure is the fathers: Rashi on 13:7.'},
+        {tag:'P6',h:'Moses and the fathers never knew God as a man, or as three persons.',
+          sub:'Ask: “Did Israel at Sinai see a form? Did Moses teach that God would become a man?” (Deut 4:15; Num 23:19; Hosea 11:9; Maimonides, Yesodei ha-Torah 1:8.)',
+          denyLabel:'If they say “there were hints”',deny:'The Catholic Encyclopedia calls it “the sounder view” that the Old Covenant gave “no distinct intimation” of the Trinity. Even the disciples only understood afterwards (John 12:16; 20:9).'},
+        {tag:'P7',h:'So in John 10, Israel heard a man claim to be a God their fathers never knew, and the unbreakable Torah told them exactly what to do.',
+          sub:'The Jews said it themselves: “We have a law, and by our law he ought to die, because he made himself the Son of God” (John 19:7).',
+          denyLabel:'If they say “but he really was God”',deny:'Deuteronomy 13 is applied by the hearers, on the day, with what their fathers knew. “Mine is the real one” is what every enticer says.'},
+        {tag:'∴',con:true,h:'Either the Jews obeyed God when they picked up stones, or Jesus never claimed to be God.',
+          sub:'Now ask calmly: “You said yes to all seven. Which one are you taking back?”'}
       ]},
       {kind:'chess',moves:[
-        {tone:'m-us',k:'1 · Your opening',h:'Run the six questions',p:'Don’t mention stoning or the dilemma yet. Ask P1–P6 one at a time and get six plain yeses.'},
-        {tone:'m-them',k:'2 · Their reflex',h:'“But he really WAS God!”',p:'As the trap closes they answer the truth question. Deuteronomy 13 never asks it: it asks what the fathers knew.'},
-        {tone:'m-trap',k:'3 · Close the door',h:'“Every enticer says that.”',p:'Point to 13:6: “thou, nor thy fathers”. The test protects Israel from exactly that plea, even with real miracles (13:3).'},
+        {tone:'m-us',k:'1 · Your opening',h:'“Do you believe Jesus is God?”',p:'Start with what they love to affirm. Get P1–P4 (Jesus is God, he claimed it in John 10, the Jews understood him, the Torah can’t be broken) before Deuteronomy 13 is even mentioned.'},
+        {tone:'m-us',k:'2 · Spring it',h:'Read Deuteronomy 13 aloud',p:'P5–P6: the test for a miracle-worker, the phrase “thou, nor thy fathers”, and the fact that the fathers never knew God as a man.'},
+        {tone:'m-them',k:'3 · Their reflex',h:'“But he really WAS God!”',p:'They answer the truth question. Deuteronomy 13 never asks it: it asks what the fathers knew, and Ramban says this prophet even speaks in the LORD’s name.'},
         {tone:'m-mate',k:'4 · Force the choice',h:'Justified Jews, or a non-divine Jesus',p:'Horn A: God’s Torah commanded his death. Horn B: the Jews misheard, so Jesus never claimed deity. Horn C (“they were ignorant”, Acts 3:17): ignorant of what the fathers never knew, so they obeyed the Torah. Every escape below lands in one of these.'}
       ]},
       {kind:'compare',
@@ -299,15 +324,16 @@ const root=N(cr(ARG,CE,SAN,LIG),
     quotes:[
       {by:'Deuteronomy 13:6, 8 (KJV)',en:'If thy brother… or thy friend, which is as thine own soul, entice thee secretly, saying, Let us go and serve other gods, which thou hast not known, thou, nor thy fathers… neither shall thine eye pity him… But thou shalt surely kill him.',ref:'Deut 13:6–9 (Hebrew 13:7–10)'},
       {by:'John 10:31, 33 (KJV)',en:'Then the Jews took up stones again to stone him… For a good work we stone thee not; but for blasphemy; and because that thou, being a man, makest thyself God.',ref:'John 10:30–33'},
+      {by:'Rashi on Deuteronomy 13:7 (Heb.), from Sifrei Devarim 87',en:'This is a great disgrace for you: even the nations do not abandon what their fathers handed down to them, and this one tells you: abandon what your fathers handed down to you!',ref:'Rashi on “which you have not known, you nor your fathers”'},
       {by:'Deuteronomy 13:3 (KJV)',en:'Thou shalt not hearken unto the words of that prophet, or that dreamer of dreams: for the LORD your God proveth you.',ref:'Deut 13:1–3 (Hebrew 13:2–4)'}
     ]
   });
-root.forkTitle='Now watch where they run · 17 escape routes';
-root.forkSub='After the six yeses, every Christian reply is one of these. Tap the one they use.';
+root.forkTitle='Now watch where they run · 18 escape routes';
+root.forkSub='After the seven yeses, every Christian reply is one of these. Tap the one they use.';
 
 card('christianity/jesus/proof-texts/deuteronomy-13-dilemma',{
   title:"The Deuteronomy 13 dilemma: were the Jews right to stone Jesus?",
-  k:"Deut 13 · John 10:30–33 · 6-Premise Yes-Ladder",
+  k:"Deut 13 · John 10:30–33 · 7-Premise Yes-Ladder",
   blurb:"If Jesus claimed to be God and the Jews understood him, the Torah commanded them to stone him. Or he never made the claim.",
   claim:"Jesus claimed to be God (John 10:30–33), the Jews understood him correctly, and his miracles prove the claim.",
   tree:root,
