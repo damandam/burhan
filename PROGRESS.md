@@ -572,3 +572,9 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 ## 2026-12-08 · Proving Q goes live
 - New scrolly explainer "Proving Q & Gospel Copying" (`topics/2026-12-08-proving-q.js`) with its renderer `scrolly.js` / `scrolly.css`, the scrolly hook + "Proving Q" quick search in index.html, and step indexing in search-engine.js.
 - The 9 slide images were ~2 MB PNGs; shipped as 60–150 KB WebP in shots/proving-q/ (PNG originals kept locally, not committed).
+
+## 2026-12-08 · Is Muhammad really from Ishmael? Jurhum, Yemen & the pre-Islamic witnesses
+- New card `christianity/islam-vs/prophecies/ishmael-jurhum-arab-descent` (topics/2026-12-08-ishmael-jurhum-descent.js), 9 branches. It answers the Jurhum/Yemen attack from the 2026 "Did Jesus teach Islam?" debate.
+- Branches: Jurhum are in-laws (Bukhārī 3364); ʿĀriba vs Mustaʿriba; "learned Arabic"; Gen 21:21's Egyptian wife; Jubilees 20:13 + Josephus Ant. 1.12.2/1.12.4/2.3.3; Origen CC 5.48 + Sozomen HE 6.38; the Tema/Dumah/Kedar geography; Midianites = Ishmaelites (Judges 8:24); gaps beyond ʿAdnān vs Matthew 1:8.
+- Sources: Deen Responds, Islamic Apologetics and Averroes 1/2 Discord. Primary texts checked on sunnah.com, pseudepigrapha.com (Charles 1913), Gutenberg Whiston and newadvent NPNF/ANF. 5 shots `shots/ishmael-*.webp`.
+- Not used (unverified): the "Goramenoi = Jurhum" identification; the Jerome passages are marked as leads.
