@@ -95,8 +95,23 @@ enhance("Exact existing card title", [
 ```
 First read the existing card's source file (`find-card.js` shows the file) and add only what is missing.
 
-### 3c. Register the file
-Add your file name (without `.js`) at the **end** of the loader list near the bottom of `index.html` — the long array of names that ends with `]`. Later files override earlier ones. This one line is the only change you make to `index.html`.
+### 3c. Verse popups: always (Noel's standing rule)
+Every Bible or Qurʾān verse a card cites must be tappable: tapping it shows the **whole verse** plus a **short context summary** (`topics/verse-popups.js` does the linking and the popup). So at the end of every new or enhanced card file, add the text of every cited verse and a context line for each passage:
+```js
+(window.VERSE_DATA=window.VERSE_DATA||[]).push({
+  verses:{ 'John 10:30':'I and my Father are one.', 'Qurʾān 19:36':'…' },      // full book names, English verse numbering
+  ctx:[ {b:'John',c:10,f:22,t:30,s:'Two or three sentences: who is speaking, to whom, what happens around these verses.'} ]
+});
+```
+- Bible text: KJV (public domain), e.g. from `https://bible-api.com/<ref>?translation=kjv`. Qurʾān: Saheeh International (`api.alquran.cloud/v1/ayah/<s>:<a>/en.sahih`). Copy the text exactly; never type it from memory.
+- Book names: Genesis, Exodus, Leviticus, Numbers, Deuteronomy, …, Psalm, Isaiah, Matthew, Mark, Luke, John, Acts, 1 Corinthians, …, Qurʾān (abbreviations like Deut, Matt, Isa, 1 Cor in the card text are matched automatically).
+- Every cited verse needs a `ctx` entry covering it. Ranges link verse by verse (“John 10:31–33” shows all three).
+- Write card text in English numbering. When a source uses Hebrew numbering, write it as `Deut 13:8 (Heb. 13:9)`; “Heb.” refs are not linked.
+- A bare reference like “8:58–59” links only when it continues a list right after a full one (“John 5:18; 8:58–59”), so write the book name when in doubt.
+- To list every reference your card makes, run the parser from `topics/verse-popups.js` over your file's strings (see how it was done for `2026-12-07-deuteronomy-13-dilemma.js`).
+
+### 3d. Register the file
+Add your file name (without `.js`) at the **end** of the loader list near the bottom of `index.html` — the long array of names that ends with `]` (keep `'verse-popups'` in the list). Later files override earlier ones. This one line is the only change you make to `index.html`.
 
 ## 4. Test before pushing
 1. `node --check topics/<file>.js`
