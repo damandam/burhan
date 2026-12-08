@@ -288,6 +288,23 @@
                 bodyParts.push(ev.en || '', ev.ar || '', ev.ref || '');
               }
             }
+            if (a.mode === 'scrolly' && Array.isArray(a.steps)) {
+              for (const st of a.steps) {
+                nodeCount++;
+                const strip = s => String(s || '').replace(/<[^>]+>/g, ' ');
+                if (st.title) { nodeParts.push(st.title); rawSnips.push(st.title); }
+                if (st.source) bodyParts.push(st.source);
+                for (const pp of [].concat(st.p || [])) bodyParts.push(strip(pp));
+                for (const rb of (st.rebuttals || [])) {
+                  nodeParts.push(rb.q || '');
+                  for (const ap of [].concat(rb.ans || [])) bodyParts.push(strip(ap));
+                  if (rb.sub) bodyParts.push(strip(rb.sub.html || rb.sub.text || ''));
+                }
+                const sv = st.visual || {};
+                for (const bc of (sv.cards || [])) bodyParts.push(bc.ref || '', strip(bc.html || bc.text || ''));
+                for (const br of (sv.branches || [])) bodyParts.push(br.title || '', strip(br.detailHtml || br.detail || ''));
+              }
+            }
             const tRoot = a.tree || null;
             if (tRoot) {
               nodeCount = 0;

@@ -568,3 +568,7 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 - `topics/2026-12-08-allah-father-in-any-sense.js`: 8 new branches on "Why Islam doesn't call Allah 'Father'": Q 19:88–93 vs 19:93 + Surah 112 vs Nicaea; Q 5:18 with al-Ṭabarī & Ibn Kathīr; Deut 32:5–6 conditional sonship; Ibn Taymiyya's rule on terms (Majmūʿ 17:304); al-Jawāb al-Ṣaḥīḥ 3:90 & 3:194; al-Ghazālī (al-Radd al-jamīl p.155) & al-Ṭūfī (Demiri p.127); the debate's Baal "title vs identity" counter; warning not to use Isaiah 56:5 (eunuchs).
 - Source: The Orthodox Muslim, "Is Allah a Father In Any Sense?" (14 Feb 2026) + debate "Did Jesus Teach Islam" (YouTube a_COKKVhrEY). 8 scans in shots/father-*.webp.
 - Fixed: Jawāb vol. 3 second passage is p. 194 (article says 193); debate's "Deuteronomy 13:6" is Deut 32:6.
+
+## 2026-12-08 · Proving Q goes live
+- New scrolly explainer "Proving Q & Gospel Copying" (`topics/2026-12-08-proving-q.js`) with its renderer `scrolly.js` / `scrolly.css`, the scrolly hook + "Proving Q" quick search in index.html, and step indexing in search-engine.js.
+- The 9 slide images were ~2 MB PNGs; shipped as 60–150 KB WebP in shots/proving-q/ (PNG originals kept locally, not committed).
