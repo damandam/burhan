@@ -578,3 +578,7 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 - Branches: Jurhum are in-laws (Bukhārī 3364); ʿĀriba vs Mustaʿriba; "learned Arabic"; Gen 21:21's Egyptian wife; Jubilees 20:13 + Josephus Ant. 1.12.2/1.12.4/2.3.3; Origen CC 5.48 + Sozomen HE 6.38; the Tema/Dumah/Kedar geography; Midianites = Ishmaelites (Judges 8:24); gaps beyond ʿAdnān vs Matthew 1:8.
 - Sources: Deen Responds, Islamic Apologetics and Averroes 1/2 Discord. Primary texts checked on sunnah.com, pseudepigrapha.com (Charles 1913), Gutenberg Whiston and newadvent NPNF/ANF. 5 shots `shots/ishmael-*.webp`.
 - Not used (unverified): the "Goramenoi = Jurhum" identification; the Jerome passages are marked as leads.
+
+## 2026-12-08 · Mark 13:32 → two natures: card links
+- New `topics/card-links.js`: any card text "→ Open card: “Exact title”" becomes a tappable chip that jumps to that card (found by title; German aliases via `window.CARD_LINK_ALIASES`). Works in proof points (also when the drawer splits the point at the colon) and in plain text.
+- New `topics/2026-12-08-hour-two-natures-link.js`: on "Mark 13:32: the Son doesn't know the Hour", under the branch "He didn't know the Hour in his human nature…" there is now a branch "As God he knew, as man he didn't: two natures, one person!". It summarises the 5-premise yes-ladder (P1–P5, the 6 escape routes, a one-line debate version) and links to "Fully God and fully man?" and "Does the two-natures doctrine make sense?". The card's first drawer also points there.
