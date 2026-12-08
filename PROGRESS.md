@@ -563,3 +563,8 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 - `tools/build-verses.js`: scans all topics, downloads public-domain KJV + BSB section headings + Pickthall Qurʾān into tools/.verse-cache (gitignored), writes `verses.json` (~1.8 MB, 847 chapters, ~12k verses incl. ±2 around). 16,033 references found, 16,014 resolved; the rest are Hebrew-numbered verses (Exod 21:37, Lev 5:20, Mal 3:22–23 …) or typos.
 - `topics/verse-popups.js` rewritten: English + German book names, Q/Surah, cross-chapter ranges, stray-number fix ("2 John 20:28"), lazy load of verses.json on first tap; popup shows section heading, verse(s) and two dimmed verses either side; card-provided context still shown on top.
 - Skill section 3c: run the builder after every card change and commit verses.json.
+
+## 2026-12-08 · "Is Allah a Father in any sense?" (enhances the Father/YHWH/Baal card)
+- `topics/2026-12-08-allah-father-in-any-sense.js`: 8 new branches on "Why Islam doesn't call Allah 'Father'": Q 19:88–93 vs 19:93 + Surah 112 vs Nicaea; Q 5:18 with al-Ṭabarī & Ibn Kathīr; Deut 32:5–6 conditional sonship; Ibn Taymiyya's rule on terms (Majmūʿ 17:304); al-Jawāb al-Ṣaḥīḥ 3:90 & 3:194; al-Ghazālī (al-Radd al-jamīl p.155) & al-Ṭūfī (Demiri p.127); the debate's Baal "title vs identity" counter; warning not to use Isaiah 56:5 (eunuchs).
+- Source: The Orthodox Muslim, "Is Allah a Father In Any Sense?" (14 Feb 2026) + debate "Did Jesus Teach Islam" (YouTube a_COKKVhrEY). 8 scans in shots/father-*.webp.
+- Fixed: Jawāb vol. 3 second passage is p. 194 (article says 193); debate's "Deuteronomy 13:6" is Deut 32:6.
