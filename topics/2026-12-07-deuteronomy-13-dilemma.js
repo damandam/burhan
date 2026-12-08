@@ -98,7 +98,7 @@ const b6=N(cr(ARG),
     "Deut 32:17 condemns precisely “new gods that came newly up”.",
     "Closer: “Progressive revelation can add to what God says. Deuteronomy 13 forbids adding to who God is.”"
   ],
-  ["Deut 12:32 (Heb 13:1); 32:17; Malachi 3:6; Numbers 23:19"]);
+  ["Deut 12:32 (Heb. 13:1); Deut 32:17; Malachi 3:6; Numbers 23:19"]);
 
 const b7=N(cr(ARG),
   "There was no lawful trial. Deuteronomy demands inquiry and witnesses (13:14; 17:6); the stoning attempts in John were a mob, and only Rome could execute (John 18:31).",
@@ -200,7 +200,7 @@ const b15=N(cr(ARG,SAN,MSH),
   "Fair, and we don’t claim the Jews in John 10 quoted Deuteronomy 13. We claim the act falls into its category: a man asking to be served as God is inviting people to serve a god the fathers didn’t know. The Gospels use Deuteronomy 13's own vocabulary for the charge, and the Talmud explicitly files “Yeshu” under it.",
   "The Gospels and the Talmud use Deuteronomy 13's words",
   [
-    "LXX Deut 13:5 (Eng; Heb 13:6): the false prophet spoke “to lead you astray” (planēsai se) from the Lord your God. Same verb of Jesus: “he deceiveth the people” (planā, John 7:12); “are ye also deceived?” (John 7:47); “that deceiver” (planos, Matt 27:63).",
+    "LXX Deut 13:5 (Heb. 13:6): the false prophet spoke “to lead you astray” (planēsai se) from the Lord your God. Same verb of Jesus: “he deceiveth the people” (planā, John 7:12); “are ye also deceived?” (John 7:47); “that deceiver” (planos, Matt 27:63).",
     "Babylonian Talmud Sanhedrin 43a: Yeshu was to be stoned because he “practised sorcery and enticed (hesit) and led Israel astray (hiddiach)”, the two verbs of Deut 13:6 and 13:5 (Heb. 13:7, 13:6). Ulla then calls him a mesit and quotes Deut 13:8 (Heb. 13:9): “neither shalt thou spare, neither shalt thou conceal him.”",
     "Mishnah Sanhedrin 7:4 lists the mesit and the maddiach (Deut 13's enticer and subverter) among those who are stoned; 7:10 defines them.",
     "Justin Martyr, Dialogue with Trypho 69: the Jews “dared to call Him a magician, and a deceiver of the people”; 108: “a Galilæan deceiver”.",

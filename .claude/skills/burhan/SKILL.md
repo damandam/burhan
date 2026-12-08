@@ -96,26 +96,26 @@ enhance("Exact existing card title", [
 First read the existing card's source file (`find-card.js` shows the file) and add only what is missing.
 
 ### 3c. Verse popups: always (Noel's standing rule)
-Every Bible or Qurʾān verse a card cites must be tappable: tapping it shows the **whole verse** plus a **short context summary** (`topics/verse-popups.js` does the linking and the popup). So at the end of every new or enhanced card file, add the text of every cited verse and a context line for each passage:
-```js
-(window.VERSE_DATA=window.VERSE_DATA||[]).push({
-  verses:{ 'John 10:30':'I and my Father are one.', 'Qurʾān 19:36':'…' },      // full book names, English verse numbering
-  ctx:[ {b:'John',c:10,f:22,t:30,s:'Two or three sentences: who is speaking, to whom, what happens around these verses.'} ]
-});
+Every Bible or Qurʾān reference on the site is tappable and shows the full verse, the section heading and the two verses before and after (`topics/verse-popups.js`). The text comes from `verses.json`, which a script builds with **no AI**:
 ```
-- Bible text: KJV (public domain), e.g. from `https://bible-api.com/<ref>?translation=kjv`. Qurʾān: Saheeh International (`api.alquran.cloud/v1/ayah/<s>:<a>/en.sahih`). Copy the text exactly; never type it from memory.
-- Book names: Genesis, Exodus, Leviticus, Numbers, Deuteronomy, …, Psalm, Isaiah, Matthew, Mark, Luke, John, Acts, 1 Corinthians, …, Qurʾān (abbreviations like Deut, Matt, Isa, 1 Cor in the card text are matched automatically).
-- Every cited verse needs a `ctx` entry covering it. Ranges link verse by verse (“John 10:31–33” shows all three).
-- Write card text in English numbering. When a source uses Hebrew numbering, write it as `Deut 13:8 (Heb. 13:9)`; “Heb.” refs are not linked.
-- A bare reference like “8:58–59” links only when it continues a list right after a full one (“John 5:18; 8:58–59”), so write the book name when in doubt.
-- To list every reference your card makes, run the parser from `topics/verse-popups.js` over your file's strings (see how it was done for `2026-12-07-deuteronomy-13-dilemma.js`).
+node tools/build-verses.js --report
+```
+Run it after **every** new or changed card, and commit the new `verses.json` with your card. It scans all `topics/*.js`, downloads the public-domain sources once into `tools/.verse-cache/` (KJV text, BSB section headings, Pickthall Qurʾān) and stores only the verses the cards cite. `--report` lists references it could not resolve (usually Hebrew verse numbering or a typo): fix those in your own card.
+- Recognised: English and German book names and abbreviations (John, Jn, Joh, Johannes, 1 Cor, 1 Kor, 1. Mose, Apg, …), `Qurʾān 4:157`, `Q 4:157`, `Surah 2:255`, ranges (`John 10:30–33`) and ranges across chapters (`Isaiah 52:13–53:12`).
+- A bare reference like `8:58–59` links only when it continues a list right after a full one (`John 5:18; 8:58–59`): write the book name when in doubt.
+- Hebrew numbering: write `Deut 13:8 (Heb. 13:9)`. `Heb.` with a dot is never linked; `Heb 1:8` without a dot means Hebrews.
+- Optional, for a flagship card: push your own verse text and a one-paragraph context per passage; it is shown above the automatic one (see the end of `topics/2026-12-07-deuteronomy-13-dilemma.js`):
+```js
+(window.VERSE_DATA=window.VERSE_DATA||[]).push({ verses:{'John 10:30':'I and my Father are one.'},
+  ctx:[{b:'John',c:10,f:22,t:30,s:'Two or three sentences on what happens around these verses.'}] });
+```
 
 ### 3d. Register the file
 Add your file name (without `.js`) at the **end** of the loader list near the bottom of `index.html` — the long array of names that ends with `]` (keep `'verse-popups'` in the list). Later files override earlier ones. This one line is the only change you make to `index.html`.
 
 ## 4. Test before pushing
 1. `node --check topics/<file>.js`
-2. `node tools/card-test.js topics/<file>.js` → must end with `bad: 0` (it also checks that screenshot files exist).
+2. `node tools/card-test.js topics/<file>.js` → must end with `bad: 0` (it also checks that screenshot files exist). Then `node tools/build-verses.js --report`.
 3. Run the site locally: `python3 -m http.server 5179` in the repo folder (Windows: `py -m http.server 5179`) and open http://localhost:5179 (password `Noel`).
    - Search for your card's title in the search box; open it; open "Full proof"; screenshots load.
    - For an enhancement: the existing card now shows your new branch.
@@ -124,7 +124,7 @@ Add your file name (without `.js`) at the **end** of the loader list near the bo
 
 ## 5. Publish
 1. Add a short entry at the end of `PROGRESS.md` (date, what was added, sources, what you fixed).
-2. Stage only your files: `git add topics/<file>.js index.html PROGRESS.md shots/<your images>`.
+2. Stage only your files: `git add topics/<file>.js index.html PROGRESS.md verses.json shots/<your images>`.
 3. `git commit -m "Add <what>: <short description>"`, then `git pull --rebase`, then `git push`.
    - Conflict? Resolve it keeping both sides (usually two names added to the loader list — keep both). Never `git push --force`.
 4. Watch the deploy: `gh run watch $(gh run list --limit 1 --json databaseId -q '.[0].databaseId') --exit-status`.

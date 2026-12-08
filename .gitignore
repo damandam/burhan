@@ -5,3 +5,6 @@
 !.claude/skills/
 __pycache__/
 *.pyc
+
+# verse builder download cache
+tools/.verse-cache/

@@ -558,3 +558,8 @@ Sources: Troki, Faith Strengthened (PD); Kravitz, Jewish Response to Missionarie
 - New `topics/verse-popups.js` (loaded last): Bible/Qurʾān references become tappable and open the full verse (KJV / Saheeh International) plus a context summary; data via `window.VERSE_DATA` in each card file. 121 verses + 60 context summaries added for this card.
 - Hebrew-numbered refs in the card rewritten to English numbering with "(Heb. x)" so popups show the right verse.
 - Skill updated (section 3c): every new card must ship verse data.
+
+## 2026-12-08 · Verse popups everywhere (no AI)
+- `tools/build-verses.js`: scans all topics, downloads public-domain KJV + BSB section headings + Pickthall Qurʾān into tools/.verse-cache (gitignored), writes `verses.json` (~1.8 MB, 847 chapters, ~12k verses incl. ±2 around). 16,033 references found, 16,014 resolved; the rest are Hebrew-numbered verses (Exod 21:37, Lev 5:20, Mal 3:22–23 …) or typos.
+- `topics/verse-popups.js` rewritten: English + German book names, Q/Surah, cross-chapter ranges, stray-number fix ("2 John 20:28"), lazy load of verses.json on first tap; popup shows section heading, verse(s) and two dimmed verses either side; card-provided context still shown on top.
+- Skill section 3c: run the builder after every card change and commit verses.json.
